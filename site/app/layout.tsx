@@ -13,13 +13,17 @@ const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
+const homeTitle = `${site.name} | ${site.company.name}, sistemas e IA em ${site.company.city}`;
+
 export const metadata: Metadata = {
   // Base pra resolver todas as URLs relativas de metadata (OG/Twitter/canonical).
   // Sem isso o Next emite caminho relativo e os crawlers não conseguem baixar a
   // imagem de compartilhamento.
   metadataBase: new URL(site.url),
+  // A home precisa ter os dois nomes: é a página que deve responder tanto a
+  // "Hervesson Porto" quanto a "Trinc Tecnologies" na busca.
   title: {
-    default: `${site.name} — ${site.tagline}`,
+    default: homeTitle,
     template: `%s · ${site.name}`,
   },
   description: site.description,
@@ -29,7 +33,7 @@ export const metadata: Metadata = {
   publisher: site.name,
   alternates: { canonical: "/" },
   openGraph: {
-    title: `${site.name} — ${site.tagline}`,
+    title: homeTitle,
     description: site.description,
     url: "/",
     siteName: site.name,
@@ -38,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — ${site.tagline}`,
+    title: homeTitle,
     description: site.description,
   },
   robots: {

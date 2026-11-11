@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og"
 import { site } from "@/lib/site"
 import { ogFonts, OG_FONT_FAMILY } from "@/lib/og-fonts"
 
-export const alt = `${site.name} — ${site.tagline}`
+export const alt = `${site.name} | ${site.company.name}`
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 

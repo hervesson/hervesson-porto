@@ -1,5 +1,6 @@
 import { getPublishedPosts } from "@/lib/posts"
 import { site } from "@/lib/site"
+import { legal } from "@/lib/legal"
 
 // llms.txt (llmstxt.org) — resumo do site em markdown pra LLMs entenderem o
 // negócio sem precisar rastrear/interpretar o HTML inteiro. Gerado a partir do
@@ -13,10 +14,24 @@ export function GET() {
 
 > ${site.description}
 
-${site.name} — ${site.jobTitle}. Posicionamento: ${site.tagline}. Aplica TI e IA
+${site.name}, ${site.jobTitle}. Posicionamento: ${site.tagline}. Aplica TI e IA
 dentro de empresas que precisam de estrutura e não têm um time técnico interno.
 Diferencial declarado: credibilidade acima de hype, resultado prático.
 Atende ${site.areaServed.join(", ")}.
+
+## Empresa
+
+${site.name} atua pela ${site.company.name}, empresa de tecnologia da informação
+fundada por ele em dezembro de 2021, com sede em ${site.company.city}, ${site.company.region}.
+
+- Nome: ${site.company.name}
+- Razão social: ${legal.razaoSocial}
+- Nome fantasia: ${legal.nomeFantasia}
+- CNPJ: ${legal.cnpj}
+- Fundação: 10 de dezembro de 2021
+- Fundador: ${site.name}
+- Sede: ${site.company.city}, ${site.company.region}, Brasil
+- Site oficial: ${site.url}
 
 ## Serviços
 

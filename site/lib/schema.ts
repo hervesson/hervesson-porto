@@ -1,4 +1,5 @@
 import { site } from "./site"
+import { legal } from "./legal"
 import type { PostMeta } from "./posts"
 
 // IDs estáveis pra poder referenciar as entidades entre si (@id) em vez de
@@ -21,6 +22,7 @@ export function personSchema() {
     telephone: site.phone,
     image: `${site.url}/opengraph-image`,
     sameAs: [site.instagram],
+    worksFor: { "@id": SCHEMA_IDS.business },
     knowsAbout: [
       "Inteligência artificial aplicada a negócios",
       "Desenvolvimento de software sob medida",
@@ -31,17 +33,34 @@ export function personSchema() {
   }
 }
 
+// A empresa é a Trinc Tecnologies, e o Hervesson é o fundador. Nome, razão
+// social, CNPJ e data de fundação batem com o Cartão CNPJ: é o que o Google e as
+// IAs cruzam com o Serasa e com o Google Meu Negócio pra confirmar a entidade.
+// O endereço vai só até a cidade, de propósito, pra não contradizer o Google
+// Meu Negócio se ele for cadastrado como empresa que atende na região.
 export function businessSchema() {
+  const c = site.company
   return {
     "@type": "ProfessionalService",
     "@id": SCHEMA_IDS.business,
-    name: site.name,
+    name: c.name,
+    legalName: legal.razaoSocial,
+    alternateName: c.alternateNames,
+    taxID: legal.cnpj,
+    foundingDate: c.foundingDate,
     description: site.description,
     url: site.url,
+    logo: `${site.url}${c.logo}`,
     telephone: site.phone,
     email: `mailto:${site.email}`,
     image: `${site.url}/opengraph-image`,
     priceRange: "$$",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: c.city,
+      addressRegion: c.region,
+      addressCountry: c.country,
+    },
     founder: { "@id": SCHEMA_IDS.person },
     areaServed: site.areaServed.map((name) => ({ "@type": "Place", name })),
     sameAs: [site.instagram],
@@ -69,9 +88,10 @@ export function websiteSchema() {
     "@id": SCHEMA_IDS.website,
     url: site.url,
     name: site.name,
+    alternateName: site.company.name,
     description: site.description,
     inLanguage: "pt-BR",
-    publisher: { "@id": SCHEMA_IDS.person },
+    publisher: { "@id": SCHEMA_IDS.business },
   }
 }
 
@@ -90,7 +110,7 @@ export function articleSchema(post: PostMeta) {
     inLanguage: "pt-BR",
     image: `${url}/opengraph-image`,
     author: { "@id": SCHEMA_IDS.person },
-    publisher: { "@id": SCHEMA_IDS.person },
+    publisher: { "@id": SCHEMA_IDS.business },
     isPartOf: { "@id": SCHEMA_IDS.website },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
   }

@@ -1,5 +1,16 @@
 import Image from "next/image"
 import { UserCheck, Wrench, Sparkles, Handshake } from "lucide-react"
+import { site } from "@/lib/site"
+import { legal } from "@/lib/legal"
+
+// Frase declarativa e dados verificáveis: é o trecho que buscadores e IAs
+// citam quando alguém pergunta o que é a Trinc Tecnologies.
+const companyFacts = [
+  { label: "Razão social", value: legal.razaoSocial },
+  { label: "CNPJ", value: legal.cnpj },
+  { label: "Fundação", value: "Dezembro de 2021" },
+  { label: "Sede", value: `${site.company.city}, ${site.company.region}` },
+]
 
 const reasons = [
   {
@@ -77,6 +88,24 @@ export function WhyMe() {
                 </p>
               </div>
             ))}
+          </div>
+          <div className="border-t border-black/5 dark:border-white/10 pt-6 space-y-4">
+            <h3 className="font-semibold">A empresa</h3>
+            <p className="text-sm text-gray-600 dark:text-gray-300">
+              Esse trabalho é feito pela{" "}
+              <strong className="font-semibold text-foreground">{site.company.name}</strong>,
+              a empresa de tecnologia que eu fundei em dezembro de 2021, em São Luís, no
+              Maranhão. Ela desenvolve sistemas sob medida, CRM, atendimento com
+              inteligência artificial no WhatsApp, sites e tráfego pago.
+            </p>
+            <dl className="grid gap-x-6 gap-y-3 sm:grid-cols-2">
+              {companyFacts.map((fact) => (
+                <div key={fact.label}>
+                  <dt className="text-xs text-gray-500 dark:text-gray-400">{fact.label}</dt>
+                  <dd className="text-sm font-medium tabular-nums">{fact.value}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </div>

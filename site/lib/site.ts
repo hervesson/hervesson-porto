@@ -8,10 +8,22 @@ export const site = {
   jobTitle: "Especialista em TI e IA aplicada a negócios",
   tagline: "Tecnologia · Estratégia · Resultados",
   description:
-    "TI e IA aplicadas a negócios: atendimento com IA, tráfego pago, conteúdo, sistemas sob medida e automação de processos pra fazer a tecnologia trabalhar pra sua empresa.",
+    "Trinc Tecnologies, de Hervesson Porto: sistemas sob medida, CRM, atendimento com IA no WhatsApp, sites e tráfego pago pra empresas de São Luís que querem sair da planilha.",
+  // A empresa por trás da marca pessoal. Precisa estar declarada no título, nos
+  // dados estruturados e no llms.txt: sem isso, a busca por "Trinc Tecnologies"
+  // caía na página de Termos e a IA do Google citava o Serasa como fonte.
+  company: {
+    name: "Trinc Tecnologies",
+    alternateNames: ["Trinc", "Trinc American Tecnologies"],
+    foundingDate: "2021-12-10",
+    city: "São Luís",
+    region: "MA",
+    country: "BR",
+    logo: "/img/logo-light.png",
+  },
   whatsappUrl:
     "https://wa.me/5598988958835?text=Oi%2C%20Hervesson!%20Quero%20fazer%20o%20diagn%C3%B3stico%20gratuito.",
-  email: "hervessonporto@gmail.com",
+  email: "hervessonporto@trinctecnologies.com.br",
   instagram: "https://instagram.com/hervessongporto",
   instagramHandle: "@hervessongporto",
   // Telefone em formato E.164, usado no JSON-LD (schema.org espera assim).
