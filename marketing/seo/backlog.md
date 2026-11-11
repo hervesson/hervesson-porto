@@ -7,11 +7,10 @@
 
 ## Fazer primeiro
 
-- [ ] **Resolver a home local antes de qualquer outro deploy dela.** `site/app/page.tsx` tem uma
-      alteração do Hervesson que nunca foi commitada: `Clients` duas vezes, a seção de contato
-      trocada pelo ícone `Contact` do lucide, e três títulos soltos no fim ("Entre em contato",
-      "Vamos construir a melhor empresa do mundo !!!!!", "Trinc tecnologies !"). Ficou de fora do
-      commit de 2026-11-11 de propósito. Confirmar se era teste e desfazer, ou terminar
+- [x] ~~Resolver a home local~~ → **Resolvido em 2026-11-11.** A faixa de clientes estava duplicada,
+      a seção de contato tinha virado o ícone `Contact` do lucide (autocompletar do VS Code trocou o
+      `ContactCta`) e havia três títulos soltos. Tudo removido e o formulário voltou. A faixa de
+      clientes ficou antes de "Por que comigo"
 - [ ] **Search Console:** verificar o domínio, enviar o `sitemap.xml` e pedir a indexação da home
       depois do deploy de 2026-11-11
 - [ ] **Terminar e verificar o Google Meu Negócio** com o nome "Trinc Tecnologies". Serviços e

@@ -21,8 +21,8 @@ export default function Home() {
       />
       <Services />
       <HowItWorks />
-      <WhyMe />
       <Clients />
+      <WhyMe />
       <ContactCta />
     </>
   );
