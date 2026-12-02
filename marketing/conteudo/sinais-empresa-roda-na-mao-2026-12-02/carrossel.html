@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Empresário de São Luís em dezembro</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500;700&family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#cfd2d8;font-family:'Plus Jakarta Sans',sans-serif}
+
+/* ---------- base do slide ---------- */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F2F3F5;display:flex;flex-direction:column;padding:84px 80px 60px;margin-bottom:24px}
+.cap{display:flex;align-items:flex-start;gap:26px;margin-bottom:44px}
+.num{flex:0 0 68px;width:68px;height:68px;border-radius:50%;background:#0090FF;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center;margin-top:0}
+.cap h2{font-size:58px;font-weight:800;line-height:1.08;letter-spacing:-0.028em;word-spacing:0.06em;color:#1E1F24}
+.shot{flex:1;position:relative;border-radius:40px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(30,31,36,.16),0 2px 6px rgba(30,31,36,.06);display:flex;flex-direction:column;min-height:0}
+.sig{margin-top:32px;display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:600;color:#6B6E76}
+.sig .go{color:#0090FF;font-weight:700}
+
+/* capa */
+.cover h1{font-size:96px;font-weight:800;line-height:.98;letter-spacing:-0.038em;word-spacing:0.06em;color:#1E1F24;margin-bottom:52px}
+.cover h1 em{font-style:normal;color:#0090FF}
+.shotwrap{flex:1;position:relative;display:flex;min-height:0}
+.shotwrap .num{position:absolute;top:-24px;left:-20px;z-index:5;box-shadow:0 8px 18px rgba(30,31,36,.18)}
+
+/* ---------- WhatsApp: conversa ---------- */
+.ui{font-family:'Roboto',sans-serif;color:#111B21}
+.wa-h{flex:0 0 116px;background:#fff;display:flex;align-items:center;gap:18px;padding:0 30px 0 24px;border-bottom:1px solid #E9EDEF}
+.av{width:74px;height:74px;flex:0 0 74px;border-radius:50%;overflow:hidden;display:block}
+.av svg{display:block;width:100%;height:100%}
+.wa-h .who{flex:1;min-width:0}
+.wa-h .nm{font-size:33px;font-weight:500}
+.wa-h .st{font-size:23px;color:#667781;margin-top:3px}
+.icons{display:flex;gap:36px;align-items:center}
+.wa-b{flex:1;background:#EFEAE2;padding:24px 30px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;min-height:0}
+.chip{align-self:center;background:#fff;color:#54656F;font-size:22px;padding:8px 22px;border-radius:12px;margin:12px 0 6px;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.b{max-width:80%;padding:14px 20px 12px;border-radius:18px;font-size:36px;line-height:1.28;box-shadow:0 1px 1.5px rgba(0,0,0,.1)}
+.b .t{display:inline-flex;align-items:center;gap:5px;font-size:20px;color:#667781;margin-left:18px;position:relative;top:8px}
+.in{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.out{align-self:flex-end;background:#D9FDD3;border-top-right-radius:4px}
+.wa-f{flex:0 0 108px;background:#EFEAE2;display:flex;align-items:center;gap:14px;padding:4px 22px 24px}
+.wa-f .inp{flex:1;height:78px;background:#fff;border-radius:40px;display:flex;align-items:center;padding:0 30px;font-size:30px;color:#8696A0}
+.wa-f .mic{width:78px;height:78px;border-radius:50%;background:#00A884;display:flex;align-items:center;justify-content:center}
+.big .b{font-size:42px}
+
+/* ---------- WhatsApp: lista ---------- */
+.wl-h{flex:0 0 112px;display:flex;align-items:center;justify-content:space-between;padding:8px 34px 0}
+.wl-h .lg{font-size:44px;font-weight:700;color:#00A884;letter-spacing:-0.01em}
+.wl-s{margin:4px 30px 0;flex:0 0 76px;border-radius:40px;background:#F0F2F5;display:flex;align-items:center;padding:0 28px;gap:16px;font-size:29px;color:#8696A0}
+.wl-c{display:flex;gap:14px;padding:24px 30px 12px}
+.wl-c span{font-size:25px;padding:10px 24px;border-radius:30px;background:#F0F2F5;color:#54656F;font-weight:500}
+.wl-c span.on{background:#D8FDD2;color:#0A5C36;font-weight:700}
+.row{display:flex;align-items:center;gap:22px;padding:0 30px;flex:0 0 116px}
+.row .av{width:86px;height:86px;flex-basis:86px}
+.row .mid{flex:1;min-width:0;border-bottom:1px solid #EEF0F2;height:100%;display:flex;flex-direction:column;justify-content:center}
+.row .top{display:flex;justify-content:space-between;align-items:baseline}
+.row .nm{font-size:31px;font-weight:500}
+.row .tm{font-size:22px;color:#1DAA61;font-weight:500}
+.row .bot{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.row .pv{font-size:27px;color:#667781;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0;display:flex;align-items:center;gap:6px}
+.row .bd{min-width:40px;height:40px;border-radius:20px;background:#25D366;color:#fff;font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 11px;margin-left:16px}
+
+/* ---------- caderno ---------- */
+.nb{background-color:#FCFAF3;background-image:linear-gradient(90deg,transparent 116px,#EBA9A9 116px,#EBA9A9 119px,transparent 119px),repeating-linear-gradient(180deg,transparent 0,transparent 63px,#CADDEC 63px,#CADDEC 65px);background-position:0 0,0 70px}
+.holes{flex:0 0 76px;display:flex;justify-content:space-around;align-items:center;padding:0 60px;background:#FCFAF3;position:relative;z-index:1}
+.holes i{width:28px;height:28px;border-radius:50%;background:#F2F3F5;box-shadow:inset 0 3px 5px rgba(0,0,0,.18)}
+.page{position:relative;flex:1;padding:0 50px 0 146px;font-family:'Caveat',cursive;color:#1D3C8F;font-size:54px;line-height:65px;font-weight:600;transform:rotate(-0.8deg);transform-origin:left top}
+.page p{margin:0}
+.page .dt{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.page s{text-decoration-thickness:4px;text-decoration-color:#1D3C8F}
+.page .fade{-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 34%,rgba(0,0,0,.45) 46%,rgba(0,0,0,.7) 52%,rgba(0,0,0,.18) 62%,transparent 74%)}
+.scrib{position:absolute;right:40px;bottom:70px;opacity:.85}
+.ring{position:absolute;left:-60px;bottom:-40px;width:250px;height:250px;border-radius:50%;border:12px solid rgba(150,100,55,.13);box-shadow:inset 0 0 0 4px rgba(150,100,55,.06)}
+
+/* ---------- login ---------- */
+.win-t{flex:0 0 66px;background:#E7E8EC;display:flex;align-items:center;padding:0 28px;gap:12px;font-family:'Roboto',sans-serif;font-size:22px;color:#5F6368}
+.win-t i{width:18px;height:18px;border-radius:50%;display:block}
+.win-t span{margin-left:22px}
+.lg-b{flex:1;background:#F6F7F9;display:flex;align-items:center;justify-content:center;position:relative;font-family:'Roboto',sans-serif}
+.lg-card{width:600px;background:#fff;border-radius:24px;padding:50px 52px 48px;box-shadow:0 10px 30px rgba(0,0,0,.07);margin-top:40px}
+.lg-card .brand{width:86px;height:86px;border-radius:22px;background:#E3E6EC;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#8A8F98;font-size:22px;letter-spacing:.08em}
+.lg-card h3{text-align:center;font-size:40px;font-weight:700;color:#1E1F24;margin-bottom:34px}
+.fld{font-size:22px;color:#5F6368;margin-bottom:10px}
+.box{height:76px;border:2px solid #D5D8DE;border-radius:14px;display:flex;align-items:center;padding:0 22px;font-size:30px;color:#1E1F24;margin-bottom:24px}
+.box.err{border-color:#E5484D;letter-spacing:.2em}
+.errmsg{color:#E5484D;font-size:24px;margin:-12px 0 28px;display:flex;gap:10px;align-items:center}
+.btn{height:78px;border-radius:14px;background:#2F6FED;color:#fff;font-size:30px;font-weight:500;display:flex;align-items:center;justify-content:center}
+.postit{position:absolute;top:54px;right:46px;width:310px;height:290px;background:#FFE36E;transform:rotate(7deg);box-shadow:0 16px 26px rgba(0,0,0,.18);font-family:'Caveat',cursive;font-size:56px;line-height:1.02;font-weight:700;color:#1E1F24;padding:56px 30px 20px;z-index:3}
+.postit:before{content:"";position:absolute;top:-18px;left:95px;width:120px;height:40px;background:rgba(255,255,255,.55);transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+
+/* ---------- extrato ---------- */
+.ex{font-family:'Roboto',sans-serif}
+.ex-h{padding:42px 40px 20px}
+.ex-h .tt{font-size:48px;font-weight:700;color:#1E1F24}
+.ex-h .sub{font-size:25px;color:#6B7280;margin-top:8px}
+.ex-tabs{display:flex;gap:14px;padding:0 40px 24px;border-bottom:1px solid #EEF0F3}
+.ex-tabs span{font-size:24px;padding:10px 24px;border-radius:30px;background:#F1F2F4;color:#4B5563;font-weight:500}
+.ex-tabs span.on{background:#1E1F24;color:#fff}
+.ex-row{display:flex;align-items:center;gap:22px;padding:0 30px 0 40px;flex:0 0 106px;border-bottom:1px solid #F1F2F4}
+.ex-ic{width:64px;height:64px;flex:0 0 64px;border-radius:50%;background:#E7F6EC;display:flex;align-items:center;justify-content:center}
+.ex-row .l{flex:1}
+.ex-row .a{font-size:29px;font-weight:500;color:#1E1F24}
+.ex-row .n{font-size:22px;color:#6B7280;letter-spacing:.04em;margin-top:4px}
+.ex-row .v{font-size:30px;font-weight:600;color:#14843A}
+.ex-row .mk{flex:0 0 76px;height:60px;display:flex;align-items:center;justify-content:center}
+
+/* ---------- notas ---------- */
+.nt{font-family:'Inter',sans-serif;color:#1C1C1E}
+.nt-h{flex:0 0 104px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;color:#E2A300;font-size:32px;font-weight:500}
+.nt-h .bk{display:flex;align-items:center;gap:4px}
+.nt-c{padding:4px 56px}
+.nt-c .d{font-size:22px;color:#8E8E93;text-align:center;margin-bottom:26px}
+.nt-c h3{font-size:50px;font-weight:700;letter-spacing:-0.015em;margin-bottom:20px}
+.nt-c p{font-size:40px;line-height:1.58}
+.nt-c .last{font-weight:600}
+.nl{background:#F2F2F7}
+.nl-t{font-size:64px;font-weight:800;letter-spacing:-0.02em;padding:0 40px 20px}
+.nl-s{margin:0 40px 34px;height:70px;border-radius:18px;background:#E3E3E8;display:flex;align-items:center;gap:12px;padding:0 22px;font-size:29px;color:#8E8E93}
+.nl-sec{font-size:31px;font-weight:700;padding:0 52px 14px}
+.nl-g{margin:0 40px;background:#fff;border-radius:22px;overflow:hidden}
+.nl-r{padding:24px 32px 24px;border-bottom:1px solid #E5E5EA}
+.nl-r:last-child{border-bottom:none}
+.nl-r .t{font-size:35px;font-weight:700}
+.nl-r .m{font-size:27px;color:#8E8E93;margin-top:6px}
+.nl-r .m b{color:#3C3C43;font-weight:500;margin-right:14px}
+.nl-f{position:absolute;left:0;right:0;bottom:0;height:96px;display:flex;align-items:center;justify-content:center;font-size:24px;color:#3C3C43;border-top:1px solid #E0E0E5;background:#F7F7F9}
+.nl-f .cmp{position:absolute;right:36px;top:26px}
+
+/* ---------- final ---------- */
+.final{background:#0090FF;color:#fff;padding:96px 80px 70px}
+.final .ey{font-size:18px;font-weight:800;letter-spacing:.28em;opacity:.85}
+.final h2{font-size:94px;font-weight:800;letter-spacing:-0.04em;word-spacing:0.03em;line-height:.98;margin:26px 0 60px;white-space:nowrap}
+.list{display:flex;flex-direction:column;gap:24px;margin-bottom:40px}
+.li{display:flex;align-items:center;gap:26px;font-size:38px;font-weight:600;letter-spacing:-0.012em;word-spacing:0.04em}
+.li b{flex:0 0 64px;height:64px;border-radius:50%;background:#fff;color:#0090FF;font-size:28px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cta{margin-top:auto;font-size:68px;font-weight:800;letter-spacing:-0.03em;word-spacing:0.06em}
+.cta span{border-bottom:6px solid rgba(255,255,255,.9);padding-bottom:4px}
+.foot{margin-top:44px;padding-top:28px;border-top:1px solid rgba(255,255,255,.32);display:flex;align-items:center;gap:18px;font-size:24px;font-weight:600}
+.foot img{width:56px;height:56px}
+.foot .r{margin-left:auto;opacity:.85;font-weight:500}
+</style>
+</head>
+<body>
+
+<!-- 01 CAPA -->
+<div class="slide cover">
+  <h1>Empresário de<br>São Luís<br><em>em dezembro:</em></h1>
+  <div class="shotwrap">
+    <div class="num">1</div>
+    <div class="shot ui">
+      <div class="wa-h">
+        <i data-i="back"></i>
+        <i class="av" data-i="av"></i>
+        <div class="who"><div class="nm">Cliente</div><div class="st">online</div></div>
+        <div class="icons"><i data-i="video"></i><i data-i="phone"></i><i data-i="dots"></i></div>
+      </div>
+      <div class="wa-b big">
+        <div class="chip">Ontem</div>
+        <div class="b in">vcs abrem amanhã?<span class="t">21:58</span></div>
+        <div class="b out">Abrimos sim, das 8h às 18h<span class="t">22:30 <i data-i="tk"></i></span></div>
+        <div class="chip">Hoje</div>
+        <div class="b in">boa noite<span class="t">23:46</span></div>
+        <div class="b in">ainda tem?<span class="t">23:47</span></div>
+      </div>
+      <div class="wa-f"><div class="inp">Mensagem</div><div class="mic"><i data-i="mic"></i></div></div>
+    </div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span><span class="go">arrasta →</span></div>
+</div>
+
+<!-- 02 NÃO LIDAS -->
+<div class="slide">
+  <div class="cap"><div class="num">2</div><h2>Abrir o WhatsApp<br>às 7h da manhã:</h2></div>
+  <div class="shot ui">
+    <div class="wl-h"><div class="lg">WhatsApp</div><div class="icons"><i data-i="cam"></i><i data-i="dots"></i></div></div>
+    <div class="wl-s"><i data-i="search"></i>Pesquisar</div>
+    <div class="wl-c"><span>Tudo</span><span class="on">Não lidas 47</span><span>Favoritas</span><span>Grupos</span></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Cliente Renascença</span><span class="tm">06:58</span></div><div class="bot"><span class="pv">tem como entregar hoje ainda?</span><span class="bd">6</span></div></div></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Dona Graça</span><span class="tm">06:12</span></div><div class="bot"><span class="pv"><i data-i="micg"></i>4:32</span><span class="bd">4</span></div></div></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Encomenda ceia</span><span class="tm">05:40</span></div><div class="bot"><span class="pv">quanto fica pra 30 pessoas?</span><span class="bd">9</span></div></div></div>
+    <div class="row"><i class="av" data-i="grp"></i><div class="mid"><div class="top"><span class="nm">Família</span><span class="tm">02:15</span></div><div class="bot"><span class="pv">Tia Lúcia: quem fica com a farofa?</span><span class="bd">18</span></div></div></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Rafa (cabelo sábado)</span><span class="tm">01:03</span></div><div class="bot"><span class="pv">consegue me encaixar sábado cedo?</span><span class="bd">3</span></div></div></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Fornecedor gelo</span><span class="tm">00:37</span></div><div class="bot"><span class="pv">amanhã só depois das 10</span><span class="bd">2</span></div></div></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Cliente Cohama</span><span class="tm">Ontem</span></div><div class="bot"><span class="pv">vcs abrem dia 24?</span><span class="bd">3</span></div></div></div>
+    <div class="row"><i class="av" data-i="av"></i><div class="mid"><div class="top"><span class="nm">Marcos (orçamento)</span><span class="tm">Ontem</span></div><div class="bot"><span class="pv">conseguiu ver aquele orçamento?</span><span class="bd">2</span></div></div></div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 03 JÁ SAIU -->
+<div class="slide">
+  <div class="cap"><div class="num">3</div><h2>O mesmo cliente,<br>pela quarta vez:</h2></div>
+  <div class="shot ui">
+    <div class="wa-h">
+      <i data-i="back"></i>
+      <i class="av" data-i="av"></i>
+      <div class="who"><div class="nm">Cliente Cohama</div><div class="st">online</div></div>
+      <div class="icons"><i data-i="video"></i><i data-i="phone"></i><i data-i="dots"></i></div>
+    </div>
+    <div class="wa-b big">
+      <div class="chip">Hoje</div>
+      <div class="b in">já saiu?<span class="t">19:12</span></div>
+      <div class="b in">e aí, já saiu?<span class="t">19:26</span></div>
+      <div class="b in">moço??<span class="t">19:31</span></div>
+      <div class="b in">E AÍ, JÁ SAIU?<span class="t">19:44</span></div>
+      <div class="b out">tá saindo!<span class="t">19:45 <i data-i="tk"></i></span></div>
+    </div>
+    <div class="wa-f"><div class="inp">Mensagem</div><div class="mic"><i data-i="mic"></i></div></div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 04 CADERNO -->
+<div class="slide">
+  <div class="cap"><div class="num">4</div><h2>O sistema de pedidos:</h2></div>
+  <div class="shot nb">
+    <div class="holes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="page">
+      <p class="dt">ter 23/12</p>
+      <p><s>Ana: 2 tortas de frango, retira 18h</s></p>
+      <p>Dona Graça: bolo de pote + pudim, entregar no Turu</p>
+      <p>Seu Zé: pagou?? perguntar</p>
+      <p>Marcos: 3 marmitas, Calhau, 12h</p>
+      <p>Bia: unha sábado 9h ou 10h? confirmar</p>
+      <p>cliente do Insta: o bolo da foto (qual??)</p>
+      <p><s>comprar gás</s> comprar 2 gás</p>
+      <p class="fade">Rafa: 2 escondidinhos + 1 refri</p>
+      <svg class="scrib" width="300" height="150" viewBox="0 0 300 150"><path d="M10 60 C 30 10, 50 110, 70 60 S 110 10, 130 60 S 170 110, 190 60 S 230 10, 250 60 S 280 100, 290 70" fill="none" stroke="#1D3C8F" stroke-width="3.2" stroke-linecap="round" opacity=".55"/><path d="M20 110 C 35 85, 50 135, 65 110 S 95 85, 110 110 S 140 135, 155 110 S 185 85, 200 110" fill="none" stroke="#1D3C8F" stroke-width="3" stroke-linecap="round" stroke-dasharray="26 9 14 12" opacity=".4"/></svg>
+    </div>
+    <div class="ring"></div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 05 SENHA -->
+<div class="slide">
+  <div class="cap"><div class="num">5</div><h2>24 de dezembro.<br>A Cris tá de folga:</h2></div>
+  <div class="shot">
+    <div class="win-t"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span>Sistema da loja</span></div>
+    <div class="lg-b">
+      <div class="postit">senha:<br>pergunta pra Cris</div>
+      <div class="lg-card">
+        <div class="brand">LOJA</div>
+        <h3>Entrar</h3>
+        <div class="fld">Usuário</div>
+        <div class="box">admin</div>
+        <div class="fld">Senha</div>
+        <div class="box err">••••••••</div>
+        <div class="errmsg"><i data-i="warn"></i>Senha incorreta. Restam 2 tentativas.</div>
+        <div class="btn">Entrar</div>
+      </div>
+    </div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 06 PIX -->
+<div class="slide">
+  <div class="cap"><div class="num">6</div><h2>Conferindo os 30 Pix<br>do dia, um por um:</h2></div>
+  <div class="shot ex">
+    <div class="ex-h"><div class="tt">Extrato</div><div class="sub">Hoje · 30 Pix recebidos</div></div>
+    <div class="ex-tabs"><span>Tudo</span><span class="on">Entradas</span><span>Saídas</span></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">MARIA S.</div></div><div class="v">R$ 45,00</div><div class="mk"><i data-i="ok"></i></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">JOSÉ R.</div></div><div class="v">R$ 120,00</div><div class="mk"><i data-i="ok"></i></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">ANA PAULA C.</div></div><div class="v">R$ 38,50</div><div class="mk"><i data-i="ok"></i></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">R. COSTA</div></div><div class="v">R$ 60,00</div><div class="mk"><i data-i="qq"></i></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">FRANCISCA L.</div></div><div class="v">R$ 45,00</div><div class="mk"><i data-i="ok"></i></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">RAIMUNDO N.</div></div><div class="v">R$ 15,00</div><div class="mk"></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">CLÁUDIA M.</div></div><div class="v">R$ 89,90</div><div class="mk"></div></div>
+    <div class="ex-row"><div class="ex-ic"><i data-i="pix"></i></div><div class="l"><div class="a">Pix recebido</div><div class="n">PEDRO H.</div></div><div class="v">R$ 32,00</div><div class="mk"></div></div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 07 FECHAMENTO -->
+<div class="slide">
+  <div class="cap"><div class="num">7</div><h2>Fechamento do mês:</h2></div>
+  <div class="shot nt">
+    <div class="nt-h"><span class="bk"><i data-i="chev"></i>Notas</span><div class="icons" style="gap:30px"><i data-i="share"></i><i data-i="more"></i></div></div>
+    <div class="nt-c">
+      <div class="d">30 de dezembro de 2026 às 23:12</div>
+      <h3>Fechamento dezembro</h3>
+      <p>entrou: uns 18 mil (acho)</p>
+      <p>fornecedor: 9 e pouco</p>
+      <p>funcionária: 3.200</p>
+      <p>aluguel: 2.500</p>
+      <p>luz e internet: ver depois</p>
+      <p>taxa da maquininha: ?</p>
+      <p>fiado: uns 600 (cobrar em janeiro)</p>
+      <p>&nbsp;</p>
+      <p class="last">sobrou: deve ter sobrado</p>
+    </div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 08 METAS -->
+<div class="slide">
+  <div class="cap"><div class="num">8</div><h2>Todo 31 de dezembro:</h2></div>
+  <div class="shot nt nl">
+    <div class="nt-h"><span class="bk"><i data-i="chev"></i>Pastas</span><div class="icons"><i data-i="more"></i></div></div>
+    <div class="nl-t">Notas</div>
+    <div class="nl-s"><i data-i="search"></i>Buscar</div>
+    <div class="nl-sec">Recentes</div>
+    <div class="nl-g">
+      <div class="nl-r"><div class="t">Metas 2027</div><div class="m"><b>Hoje</b>1. organizar a empresa</div></div>
+      <div class="nl-r"><div class="t">Metas 2026</div><div class="m"><b>31/12/2025</b>1. organizar a empresa</div></div>
+      <div class="nl-r"><div class="t">Metas 2025</div><div class="m"><b>31/12/2024</b>1. organizar a empresa</div></div>
+      <div class="nl-r"><div class="t">Metas 2024</div><div class="m"><b>31/12/2023</b>1. organizar a empresa</div></div>
+    </div>
+    <div class="nl-f">4 notas<i class="cmp" data-i="compose"></i></div>
+  </div>
+  <div class="sig"><span>@hervessongporto</span></div>
+</div>
+
+<!-- 09 FINAL -->
+<div class="slide final">
+  <div class="ey">EMPRESÁRIO DE SÃO LUÍS EM DEZEMBRO</div>
+  <h2>Qual desses é você?</h2>
+  <div class="list">
+    <div class="li"><b>1</b>O "ainda tem?" às 23h47</div>
+    <div class="li"><b>2</b>As 47 conversas não lidas</div>
+    <div class="li"><b>3</b>O "já saiu?" pela quarta vez</div>
+    <div class="li"><b>4</b>O caderno de pedidos</div>
+    <div class="li"><b>5</b>Só a Cris sabe a senha</div>
+    <div class="li"><b>6</b>Os 30 Pix conferidos na mão</div>
+    <div class="li"><b>7</b>O fechamento no olho</div>
+    <div class="li"><b>8</b>"Ano que vem eu organizo"</div>
+  </div>
+  <div class="cta"><span>Comenta o número.</span></div>
+  <div class="foot"><img src="../../../identidade/icon3.png" alt=""><span>@hervessongporto</span><span class="r">Tecnologia aplicada a negócio</span></div>
+</div>
+
+<script>
+const AV='<svg viewBox="0 0 212 212"><rect width="212" height="212" fill="#DFE5E7"/><path fill="#fff" d="M106 45c-22.6 0-41 18.4-41 41s18.4 41 41 41 41-18.4 41-41-18.4-41-41-41zm0 96c-38 0-73.6 17.9-80 44 19.6 17 48.6 27 80 27s60.4-10 80-27c-6.4-26.1-42-44-80-44z"/></svg>';
+const GRP='<svg viewBox="0 0 212 212"><rect width="212" height="212" fill="#DFE5E7"/><circle cx="136" cy="82" r="24" fill="#fff" opacity=".8"/><path fill="#fff" opacity=".8" d="M112 124c7-7 16-11 26-11 22 0 42 16 46 41h-58c-3-11-8-21-14-30z"/><circle cx="80" cy="90" r="29" fill="#fff"/><path fill="#fff" d="M26 172c4-29 28-47 54-47s50 18 54 47z"/></svg>';
+const I={
+ av:AV, grp:GRP,
+ back:'<svg viewBox="0 0 24 24" width="36" height="36"><path fill="#54656F" d="M12 4l1.4 1.4L7.8 11H20v2H7.8l5.6 5.6L12 20l-8-8z"/></svg>',
+ video:'<svg viewBox="0 0 24 24" width="40" height="40"><path fill="#54656F" d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>',
+ phone:'<svg viewBox="0 0 24 24" width="34" height="34"><path fill="#54656F" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>',
+ dots:'<svg viewBox="0 0 24 24" width="34" height="34"><circle cx="12" cy="5" r="2" fill="#54656F"/><circle cx="12" cy="12" r="2" fill="#54656F"/><circle cx="12" cy="19" r="2" fill="#54656F"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" width="38" height="38"><path fill="#fff" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>',
+ micg:'<svg viewBox="0 0 24 24" width="28" height="28"><path fill="#1DAA61" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>',
+ cam:'<svg viewBox="0 0 24 24" width="38" height="38"><path fill="#54656F" d="M9 3L7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>',
+ search:'<svg viewBox="0 0 24 24" width="32" height="32"><path fill="#8696A0" d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>',
+ tk:'<svg viewBox="0 0 16 11" width="24" height="17"><path fill="#53BDEB" d="M11.07.65l-.6-.46a.36.36 0 0 0-.5.06L4.6 7.08 2.3 4.93a.36.36 0 0 0-.51.02l-.52.55a.36.36 0 0 0 .02.51l3.03 2.83a.36.36 0 0 0 .52-.04l6.3-7.7a.36.36 0 0 0-.07-.45zM15.07.65l-.6-.46a.36.36 0 0 0-.5.06L7.6 8.08l-.8-.75-.47.6 1.12 1.05a.36.36 0 0 0 .52-.04l7.3-7.7a.36.36 0 0 0-.07-.45z"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" width="28" height="28"><circle cx="12" cy="12" r="10" fill="#E5484D"/><rect x="11" y="6" width="2" height="8" rx="1" fill="#fff"/><circle cx="12" cy="17" r="1.3" fill="#fff"/></svg>',
+ pix:'<svg viewBox="0 0 24 24" width="32" height="32"><path fill="#14843A" d="M19 6.4L17.6 5 7 15.6V9H5v10h10v-2H8.4z"/></svg>',
+ ok:'<svg viewBox="0 0 70 56" width="60" height="48"><path d="M6 30 Q14 38 23 49 Q38 22 64 5" fill="none" stroke="#D7263D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ qq:'<svg viewBox="0 0 80 70" width="70" height="60"><ellipse cx="40" cy="35" rx="33" ry="28" fill="none" stroke="#D7263D" stroke-width="4" transform="rotate(-10 40 35)"/><text x="41" y="51" text-anchor="middle" font-family="Caveat" font-size="50" font-weight="700" fill="#D7263D">?</text></svg>',
+ chev:'<svg viewBox="0 0 24 24" width="40" height="40"><path fill="none" stroke="#E2A300" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M15 4l-8 8 8 8"/></svg>',
+ share:'<svg viewBox="0 0 24 24" width="38" height="38"><path fill="none" stroke="#E2A300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',
+ more:'<svg viewBox="0 0 24 24" width="40" height="40"><circle cx="12" cy="12" r="10" fill="none" stroke="#E2A300" stroke-width="2"/><circle cx="7.5" cy="12" r="1.4" fill="#E2A300"/><circle cx="12" cy="12" r="1.4" fill="#E2A300"/><circle cx="16.5" cy="12" r="1.4" fill="#E2A300"/></svg>',
+ compose:'<svg viewBox="0 0 24 24" width="42" height="42"><path fill="none" stroke="#E2A300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5M17.5 2.5a2.1 2.1 0 0 1 3 3L12 14l-4 1 1-4z"/></svg>'
+};
+document.querySelectorAll('[data-i]').forEach(e=>{const s=I[e.dataset.i]; if(s){e.innerHTML=s; e.style.display=e.classList.contains('av')?'block':'inline-flex'; e.style.fontStyle='normal';}});
+</script>
+</body>
+</html>
