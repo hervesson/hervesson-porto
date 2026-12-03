@@ -1,6 +1,7 @@
 import { getPublishedPosts } from "@/lib/posts"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
+import { formatBRL, servicePages } from "@/lib/servicos"
 
 // llms.txt (llmstxt.org) — resumo do site em markdown pra LLMs entenderem o
 // negócio sem precisar rastrear/interpretar o HTML inteiro. Gerado a partir do
@@ -41,6 +42,17 @@ fundada por ele em dezembro de 2021, com sede em ${site.company.city}, ${site.co
 - Automação de processo e operação: do lead à entrega, automatizando o que hoje é manual.
 - Google Meu Negócio: estruturação do perfil pra busca local.
 - Tráfego pago: Google Ads e Meta Ads com foco em custo de aquisição e retorno.
+
+## Páginas de serviço
+
+${servicePages
+  .map(
+    (p) =>
+      `- [${p.name}](${site.url}/servicos/${p.slug}): ${p.metaDescription}${
+        p.price ? ` Implantação a partir de ${formatBRL(p.price.from)}.` : ""
+      }`,
+  )
+  .join("\n")}
 
 ## Blog
 

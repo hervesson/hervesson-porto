@@ -1,6 +1,7 @@
 import { site } from "./site"
 import { legal } from "./legal"
 import type { PostMeta } from "./posts"
+import { servicePages, type ServicePage } from "./servicos"
 
 // IDs estáveis pra poder referenciar as entidades entre si (@id) em vez de
 // repetir o objeto inteiro em cada página. É o que permite ao Google entender
@@ -74,10 +75,17 @@ export function businessSchema() {
         "Automação de processos",
         "Google Meu Negócio",
         "Tráfego pago",
-      ].map((n) => ({
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name: n },
-      })),
+      ].map((n) => {
+        // Serviço que já tem página própria aponta pra ela, pra o catálogo da
+        // empresa e a página do serviço serem lidos como a mesma coisa.
+        const page = servicePages.find((p) => p.name === n)
+        return {
+          "@type": "Offer",
+          itemOffered: page
+            ? { "@type": "Service", "@id": serviceSchemaId(page.slug), name: n }
+            : { "@type": "Service", name: n },
+        }
+      }),
     },
   }
 }
@@ -113,6 +121,52 @@ export function articleSchema(post: PostMeta) {
     publisher: { "@id": SCHEMA_IDS.business },
     isPartOf: { "@id": SCHEMA_IDS.website },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
+  }
+}
+
+export function serviceSchemaId(slug: string) {
+  return `${site.url}/servicos/${slug}#service`
+}
+
+// Página de serviço: o Service aponta pra empresa (provider) pelo @id, então o
+// Google lê "a Trinc Tecnologies oferece isso em São Luís". O preço vai como
+// mínimo, porque o valor final depende do escopo.
+export function serviceSchema(page: ServicePage) {
+  const url = `${site.url}/servicos/${page.slug}`
+  return {
+    "@type": "Service",
+    "@id": serviceSchemaId(page.slug),
+    name: page.name,
+    serviceType: page.name,
+    description: page.metaDescription,
+    url,
+    provider: { "@id": SCHEMA_IDS.business },
+    areaServed: site.areaServed.map((name) => ({ "@type": "Place", name })),
+    ...(page.price && {
+      offers: {
+        "@type": "Offer",
+        url,
+        priceCurrency: "BRL",
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          minPrice: page.price.from,
+          priceCurrency: "BRL",
+        },
+      },
+    }),
+  }
+}
+
+// Perguntas frequentes. O Google mostra FAQ em destaque só pra poucos sites,
+// mas a marcação continua sendo o formato mais fácil de uma IA citar.
+export function faqSchema(faqs: { question: string; answer: string }[]) {
+  return {
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
   }
 }
 

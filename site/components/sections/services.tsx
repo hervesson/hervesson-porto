@@ -1,10 +1,12 @@
 import type { ComponentType, ReactNode } from "react"
+import Link from "next/link"
 import {
   Bot,
   Megaphone,
   PenSquare,
   Database,
   Workflow,
+  ChevronRight,
 } from "lucide-react"
 import { ChatDemo } from "@/components/ui/chat-demo"
 import {
@@ -23,6 +25,8 @@ interface Service {
   description: string
   features: string[]
   visual?: ReactNode
+  // Página própria do serviço, quando já existe (lib/servicos.ts).
+  href?: string
 }
 
 const services: Service[] = [
@@ -39,6 +43,7 @@ const services: Service[] = [
       "IA onde reduz perda de venda, não onde está na moda",
     ],
     visual: <ChatDemo />,
+    href: "/servicos/atendimento-ia-whatsapp",
   },
   {
     number: "02",
@@ -154,14 +159,25 @@ export function Services() {
                   </li>
                 ))}
               </ul>
-              <a
-                href={site.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-9 inline-flex items-center rounded-full border border-brand/50 px-7 py-3 text-sm font-medium text-brand transition-colors hover:bg-brand hover:text-white"
-              >
-                Descobrir se é pra mim
-              </a>
+              <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a
+                  href={site.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center rounded-full border border-brand/50 px-7 py-3 text-sm font-medium text-brand transition-colors hover:bg-brand hover:text-white"
+                >
+                  Descobrir se é pra mim
+                </a>
+                {service.href && (
+                  <Link
+                    href={service.href}
+                    className="inline-flex items-center gap-1 text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-foreground transition-colors"
+                  >
+                    Como funciona e quanto custa
+                    <ChevronRight className="w-4 h-4" />
+                  </Link>
+                )}
+              </div>
             </div>
           </div>
         ))}

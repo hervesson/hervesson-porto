@@ -3,6 +3,7 @@ import Link from "next/link"
 import { AtSign, Mail } from "lucide-react"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
+import { servicePages } from "@/lib/servicos"
 
 export function Footer() {
   return (
@@ -45,6 +46,15 @@ export function Footer() {
           >
             <Mail className="w-4 h-4" /> {site.email}
           </a>
+          {servicePages.map((page) => (
+            <Link
+              key={page.slug}
+              href={`/servicos/${page.slug}`}
+              className="hover:text-foreground transition-colors"
+            >
+              {page.name}
+            </Link>
+          ))}
           <Link
             href="/blog"
             className="hover:text-foreground transition-colors"
