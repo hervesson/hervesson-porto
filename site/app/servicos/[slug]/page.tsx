@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { Check, ChevronDown, ChevronRight, MessageCircle, ShieldCheck, Wrench } from "lucide-react"
+import { Check, ChevronDown, ChevronRight, MessageCircle, ShieldCheck, Target, Wrench } from "lucide-react"
 import { ChatDemo } from "@/components/ui/chat-demo"
-import { CrmDemo } from "@/components/ui/service-demos"
+import { CrmDemo, ProcessDemo } from "@/components/ui/service-demos"
 import { ContactCta } from "@/components/sections/contact-cta"
 import { JsonLd } from "@/components/json-ld"
 import { site } from "@/lib/site"
@@ -49,8 +49,8 @@ export async function generateMetadata({
   }
 }
 
-const visuals = { chat: ChatDemo, crm: CrmDemo }
-const icons = { shield: ShieldCheck, wrench: Wrench }
+const visuals = { chat: ChatDemo, crm: CrmDemo, process: ProcessDemo }
+const icons = { shield: ShieldCheck, wrench: Wrench, target: Target }
 
 // Link de WhatsApp com a mensagem já dizendo de qual página a pessoa veio, pra
 // saber no atendimento qual serviço trouxe o contato.

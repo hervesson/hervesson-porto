@@ -101,6 +101,7 @@ const services: Service[] = [
       "Estrutura que aparece no lucro, não só no papel",
     ],
     visual: <ProcessDemo />,
+    href: "/servicos/automacao-de-processos",
   },
 ]
 

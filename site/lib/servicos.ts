@@ -27,7 +27,7 @@ export interface ServicePage {
   updatedAt: string
   intro: string
   // Animação ao lado do título: a conversa no WhatsApp ou o cadastro no CRM.
-  visual?: "chat" | "crm"
+  visual?: "chat" | "crm" | "process"
   problem: { title: string; items: ServiceStep[] }
   stepsTitle: string
   steps: ServiceStep[]
@@ -38,7 +38,7 @@ export interface ServicePage {
     eyebrow: string
     title: string
     paragraphs: string[]
-    icon: "shield" | "wrench"
+    icon: "shield" | "wrench" | "target"
   }
   case?: {
     client: string
@@ -391,6 +391,171 @@ export const servicePages: ServicePage[] = [
         question: "Posso mudar o sistema depois?",
         answer:
           "Pode. Regra de negócio muda, e o sistema precisa acompanhar. Ajuste e parte nova entram como uma etapa, com escopo e valor próprios, e você fala direto com quem construiu.",
+      },
+      {
+        question: "Vocês atendem fora de São Luís?",
+        answer:
+          "Sim. A Trinc Tecnologies fica em São Luís e a maior parte dos clientes é daqui, mas o trabalho é feito a distância e atende empresas de qualquer cidade.",
+      },
+    ],
+  },
+  {
+    slug: "automacao-de-processos",
+    name: "Automação de processos",
+    title: "Automação de processos para empresas de São Luís",
+    metaTitle: "Automação de processos em São Luís",
+    metaDescription:
+      "A tarefa que alguém repete todo dia vira rotina que roda sozinha: conferência, aviso, lembrete e relatório. Com IA só onde ela ajuda de verdade.",
+    updatedAt: "2026-12-03",
+    intro:
+      "Toda empresa tem tarefas que alguém repete todo dia: conferir, copiar de um lugar pro outro, avisar, lembrar, montar relatório. Eu transformo essas tarefas em rotina que roda sozinha, e a sua equipe fica com o trabalho que precisa de gente.",
+    visual: "process",
+    problem: {
+      title: "O que depende de alguém lembrar, um dia fica pra trás",
+      items: [
+        {
+          title: "Tarefa repetida que ninguém vê",
+          description:
+            "Copiar dado de um sistema pro outro, conferir planilha, mandar o mesmo aviso. São horas de trabalho toda semana, e elas não aparecem em lugar nenhum.",
+        },
+        {
+          title: "A operação depende de uma pessoa",
+          description:
+            "Quando quem sabe fazer falta, a tarefa para. O processo mora na cabeça de alguém, e não na empresa.",
+        },
+        {
+          title: "O volume cresce, a equipe não",
+          description:
+            "Mais cliente, mais pedido, mais documento. Fazer na mão funciona até o dia em que o volume passa do que dá pra conferir.",
+        },
+      ],
+    },
+    stepsTitle: "Da tarefa manual à rotina automática",
+    steps: [
+      {
+        title: "Diagnóstico gratuito",
+        description:
+          "Eu mapeio as tarefas que se repetem, quanto tempo cada uma come e qual dá mais retorno automatizar primeiro.",
+      },
+      {
+        title: "Desenho da rotina",
+        description:
+          "Defino o que dispara a automação, de onde vem a informação, o que ela faz e quem é avisado quando algo foge do normal.",
+      },
+      {
+        title: "Teste com dado real",
+        description:
+          "A rotina roda com a informação de verdade da sua empresa e é conferida com você antes de assumir a tarefa.",
+      },
+      {
+        title: "No ar, com acompanhamento",
+        description:
+          "O resultado passa a chegar pronto. Eu acompanho os primeiros ciclos e ajusto o que o uso real mostrar.",
+      },
+    ],
+    includedTitle: "O que dá pra automatizar",
+    included: [
+      {
+        title: "Leitura de fontes externas",
+        description:
+          "Diário oficial, site, e-mail ou planilha lidos sozinhos, todo dia, separando o que interessa.",
+      },
+      {
+        title: "Avisos e lembretes",
+        description:
+          "Prazo, vencimento, retorno e cobrança avisados no WhatsApp, no e-mail ou no celular, na hora certa.",
+      },
+      {
+        title: "Integração entre sistemas",
+        description:
+          "A informação que entra num lugar aparece no outro, sem ninguém copiar e colar.",
+      },
+      {
+        title: "Relatórios prontos",
+        description:
+          "O número do dia, da semana ou do mês chega montado, sem planilha.",
+      },
+      {
+        title: "Documentos gerados",
+        description:
+          "Contrato, certificado, ordem de serviço e proposta saindo já preenchidos.",
+      },
+      {
+        title: "IA onde ela ajuda",
+        description:
+          "Ler, separar e resumir texto, como uma publicação ou uma mensagem de cliente. A decisão final continua com você.",
+      },
+    ],
+    extras: {
+      title: "Funciona com o que você já usa",
+      items: [
+        "WhatsApp",
+        "E-mail",
+        "Planilha",
+        "Diário oficial",
+        "O sistema que você já tem, quando ele permite integração",
+      ],
+    },
+    differential: {
+      eyebrow: "Automação com critério",
+      title: "Automatizar o que dá retorno, e não tudo",
+      icon: "target",
+      paragraphs: [
+        "Nem toda tarefa vale ser automatizada. Algumas acontecem pouco, outras mudam toda semana, e automatizar isso custa mais do que economiza.",
+        "Por isso o diagnóstico começa pela conta: quanto tempo a tarefa come, quanto custa errar nela e quanto custa automatizar. A primeira é a que mais devolve, e IA entra só onde reduz trabalho de verdade.",
+      ],
+    },
+    case: {
+      client: "Dr. Porto Advogado",
+      segment: "Escritório de advocacia",
+      logo: {
+        src: "/img/clientes/porto-advocacia.png",
+        width: 1024,
+        height: 1536,
+      },
+      title: "O Diário de Justiça lido sozinho, todo dia",
+      before:
+        "Todo dia sai o Diário de Justiça, e é nele que aparecem as intimações com prazo. Conferir isso à mão toma o tempo de quem deveria estar advogando, e quanto mais processo, maior o volume.",
+      after: [
+        "O sistema busca as publicações no Diário de Justiça Eletrônico Nacional pelo número da OAB, sem ninguém abrir o diário.",
+        "Cada intimação entra ligada ao processo certo, e o processo que ainda não estava cadastrado entra sozinho.",
+        "O sistema sugere o prazo de cada intimação, e a data final só vale depois que alguém do escritório confirma.",
+        "Quando um prazo está perto de vencer, o aviso chega no celular.",
+        "Nos primeiros meses foram 39 processos e 91 intimações registrados, sem ninguém digitar.",
+      ],
+      takeaway:
+        "O prazo deixou de depender de alguém abrir o Diário página por página, e a decisão continua com o advogado.",
+    },
+    faqs: [
+      {
+        question: "Que tipo de tarefa dá pra automatizar?",
+        answer:
+          "Toda tarefa que se repete, segue uma regra e usa informação que está em algum lugar: um diário oficial, uma planilha, um sistema, um e-mail. Conferir, copiar, avisar, cobrar e montar relatório são os casos mais comuns.",
+      },
+      {
+        question: "Preciso trocar os sistemas que já uso?",
+        answer:
+          "Na maioria das vezes, não. A automação trabalha com o que você já tem, desde que dê pra ler a informação de lá. Quando não dá, o diagnóstico mostra a alternativa.",
+      },
+      {
+        question: "E se a automação errar?",
+        answer:
+          "Ela é testada com dado real antes de assumir a tarefa, e o que foge do normal gera aviso pra uma pessoa olhar. Decisão importante, como a data de um prazo, continua com você.",
+      },
+      {
+        question: "Quanto custa?",
+        answer:
+          "Depende de quantas tarefas e quantos sistemas entram. O valor sai fechado na proposta, depois do diagnóstico gratuito, que já mostra quanto tempo a tarefa come hoje pra você comparar.",
+      },
+      {
+        question: "Tem custo mensal?",
+        answer:
+          "Existe o custo de hospedagem e, quando a rotina manda mensagem no WhatsApp ou usa IA, o custo desses serviços. Tudo é pago direto aos fornecedores, na conta da sua empresa, e eu passo a estimativa antes de começar.",
+      },
+      {
+        question: "Isso serve só pra escritório de advocacia?",
+        answer:
+          "Não. O escritório é um exemplo, mas a lógica vale pra qualquer negócio que depende de alguém lembrar de fazer algo todo dia: clínica com retorno, empresa com contrato que vence, loja com estoque, prestador com garantia.",
       },
       {
         question: "Vocês atendem fora de São Luís?",
