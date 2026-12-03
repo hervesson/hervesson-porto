@@ -29,7 +29,7 @@ const reasons = [
     icon: Sparkles,
     title: "IA aplicada, não modinha",
     description:
-      "IA entra onde reduz retrabalho e perda de venda — não porque está na moda.",
+      "IA entra onde reduz retrabalho e perda de venda, não porque está na moda.",
   },
   {
     icon: Handshake,
@@ -72,7 +72,7 @@ export function WhyMe() {
             </p>
             <blockquote className="border-l-2 border-brand pl-4 text-gray-700 dark:text-gray-200 italic">
               &ldquo;Você não precisa virar uma empresa de tecnologia. Precisa
-              de alguém pensando em TI do jeito que pensa em estratégia — antes
+              de alguém pensando em TI do jeito que pensa em estratégia: antes
               do problema aparecer, não depois.&rdquo;
             </blockquote>
           </div>

@@ -9,7 +9,7 @@ const steps = [
     number: "02",
     title: "Solução sob medida",
     description:
-      "Construo o sistema, a automação ou a campanha que o diagnóstico apontou — desenhado pro seu processo, não um template genérico com a sua logo em cima.",
+      "Construo o sistema, a automação ou a campanha que o diagnóstico apontou. Desenhado pro seu processo, não um template genérico com a sua logo em cima.",
   },
   {
     number: "03",

@@ -32,7 +32,7 @@ const services: Service[] = [
     name: "IA aplicada",
     title: "Atendimento que responde antes do cliente desistir",
     description:
-      "Cliente que espera demais compra do concorrente. Um atendente de IA responde no WhatsApp na hora, qualifica e agenda — enquanto você toca o negócio.",
+      "Cliente que espera demais compra do concorrente. Um atendente de IA responde no WhatsApp na hora, qualifica e agenda enquanto você toca o negócio.",
     features: [
       "Resposta imediata no WhatsApp, a qualquer hora",
       "Lead chega até você já qualificado",
@@ -46,7 +46,7 @@ const services: Service[] = [
     name: "Tráfego pago",
     title: "Sua empresa na frente de quem já está procurando",
     description:
-      "Campanhas de Google e Meta Ads calibradas pro seu ticket, pra atrair quem quer comprar — não curioso que só navega.",
+      "Campanhas de Google e Meta Ads calibradas pro seu ticket, pra atrair quem quer comprar, não curioso que só navega.",
     features: [
       "Google Ads e Meta Ads gerenciados de ponta a ponta",
       "Foco em custo de aquisição e retorno, não em curtida",
@@ -72,7 +72,7 @@ const services: Service[] = [
     number: "04",
     icon: Database,
     name: "Sistemas & CRM",
-    title: "Seus clientes organizados num lugar só — e que é seu",
+    title: "Seus clientes organizados num lugar só, e que é seu",
     description:
       "Cadastro na planilha, histórico no WhatsApp, proposta no e-mail. Um sistema feito pro seu processo junta tudo isso, e nada mais se perde.",
     features: [
@@ -121,8 +121,8 @@ export function Services() {
         </h2>
         <p className="text-gray-600 dark:text-gray-300">
           Tráfego que traz o cliente certo, atendimento que não deixa venda
-          escapar, conteúdo que gera confiança e sistemas que organizam tudo —
-          cada peça reforça a outra.
+          escapar, conteúdo que gera confiança e sistemas que organizam tudo.
+          Cada peça reforça a outra.
         </p>
       </div>
 

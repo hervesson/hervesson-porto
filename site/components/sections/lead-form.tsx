@@ -99,7 +99,7 @@ export function LeadForm() {
       )}
       {status === "invalid-phone" && (
         <p className="text-sm text-red-300 text-center">
-          Confere o número do WhatsApp — falta dígito.
+          Confere o número do WhatsApp: falta dígito.
         </p>
       )}
     </form>

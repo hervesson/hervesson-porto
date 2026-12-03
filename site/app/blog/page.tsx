@@ -3,7 +3,7 @@ import Link from "next/link"
 import { getPublishedPosts } from "@/lib/posts"
 
 const BLOG_DESCRIPTION =
-  "TI, IA e estratégia aplicadas a negócios — sem hype, com resultado prático."
+  "TI, IA e estratégia aplicadas a negócios, sem hype e com resultado prático."
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -33,8 +33,7 @@ export default function BlogPage() {
           Blog
         </h1>
         <p className="text-gray-600 dark:text-gray-300">
-          TI, IA e estratégia aplicadas a negócios — sem hype, com resultado
-          prático.
+          {BLOG_DESCRIPTION}
         </p>
       </div>
       {posts.length === 0 ? (
