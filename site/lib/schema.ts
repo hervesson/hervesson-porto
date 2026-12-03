@@ -71,7 +71,8 @@ export function businessSchema() {
       itemListElement: [
         "Atendimento com IA no WhatsApp",
         "Desenvolvimento de sites",
-        "Sistemas sob medida e CRM",
+        "Sistema de gestão sob medida",
+        "CRM",
         "Automação de processos",
         "Google Meu Negócio",
         "Tráfego pago",

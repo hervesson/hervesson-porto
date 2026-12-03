@@ -26,19 +26,25 @@ export interface ServicePage {
   // Quando o texto foi revisado pela última vez (sitemap).
   updatedAt: string
   intro: string
-  // Animação ao lado do título. Só existe "chat" por enquanto.
-  visual?: "chat"
+  // Animação ao lado do título: a conversa no WhatsApp ou o cadastro no CRM.
+  visual?: "chat" | "crm"
   problem: { title: string; items: ServiceStep[] }
   stepsTitle: string
   steps: ServiceStep[]
   includedTitle: string
   included: ServiceStep[]
   extras?: { title: string; items: string[] }
-  differential?: { eyebrow: string; title: string; paragraphs: string[] }
+  differential?: {
+    eyebrow: string
+    title: string
+    paragraphs: string[]
+    icon: "shield" | "wrench"
+  }
   case?: {
     client: string
     segment: string
-    logo?: string
+    // Tamanho real do arquivo, pra a logo aparecer sem corte, seja quadrada ou larga.
+    logo?: { src: string; width: number; height: number }
     title: string
     before: string
     after: string[]
@@ -149,6 +155,7 @@ export const servicePages: ServicePage[] = [
     differential: {
       eyebrow: "Conexão oficial",
       title: "Sem risco de ter o número bloqueado",
+      icon: "shield",
       paragraphs: [
         "Muita ferramenta barata liga o WhatsApp por um caminho não oficial, que imita o WhatsApp Web. Funciona até o dia em que o número é bloqueado, e junto com ele vai o principal canal de venda da empresa.",
         "Eu trabalho só com a API oficial do WhatsApp. A Trinc Tecnologies é empresa verificada na Meta e foi aprovada como Tech Provider, o cadastro que permite conectar o WhatsApp de clientes. É isso que deixa ligar o atendente no número que você já divulga, mantendo o aplicativo no seu celular.",
@@ -157,7 +164,7 @@ export const servicePages: ServicePage[] = [
     case: {
       client: "Arena Power Mix",
       segment: "Açaiteria",
-      logo: "/img/clientes/acai-power-mix.jpeg",
+      logo: { src: "/img/clientes/acai-power-mix.jpeg", width: 1254, height: 1254 },
       title: "O pedido inteiro dentro do WhatsApp",
       before:
         "Os pedidos da Arena Power Mix chegavam pelo WhatsApp e eram montados à mão, na conversa. Funcionava, até o movimento crescer.",
@@ -215,6 +222,180 @@ export const servicePages: ServicePage[] = [
         question: "Vocês atendem fora de São Luís?",
         answer:
           "Sim. A Trinc Tecnologies fica em São Luís e a maior parte dos clientes é daqui, mas a implantação é feita a distância e atende empresas de qualquer cidade.",
+      },
+    ],
+  },
+  {
+    slug: "sistema-de-gestao-sob-medida",
+    name: "Sistema de gestão sob medida",
+    title: "Sistema de gestão sob medida para empresas de São Luís",
+    metaTitle: "Sistema de gestão sob medida em São Luís",
+    metaDescription:
+      "Clientes, agenda, ordem de serviço, financeiro e estoque num lugar só, feito do jeito que a sua empresa trabalha. No computador e no celular.",
+    updatedAt: "2026-12-03",
+    intro:
+      "Clientes, agenda, ordem de serviço, financeiro e estoque num lugar só, feito do jeito que a sua empresa trabalha. A informação para de se espalhar entre planilha, caderno e WhatsApp, e o que depende de alguém lembrar passa a acontecer sozinho.",
+    visual: "crm",
+    problem: {
+      title: "Quando a empresa cresce, a planilha não acompanha",
+      items: [
+        {
+          title: "A informação mora em cinco lugares",
+          description:
+            "Planilha, caderno, conversa de WhatsApp e a cabeça de quem atende. Pra responder uma pergunta simples, alguém precisa parar e procurar.",
+        },
+        {
+          title: "O que depende de lembrar fica pra trás",
+          description:
+            "Retorno, renovação, cobrança, garantia vencendo. Quando ninguém lembra, não acontece, e é receita que a empresa já tinha conquistado.",
+        },
+        {
+          title: "Sistema pronto que não encaixa",
+          description:
+            "Você paga por usuário, usa uma parte, e o resto da operação continua na planilha porque o sistema não faz do jeito que a sua empresa faz.",
+        },
+      ],
+    },
+    stepsTitle: "Do diagnóstico ao sistema em uso",
+    steps: [
+      {
+        title: "Diagnóstico gratuito",
+        description:
+          "Eu entendo a operação de ponta a ponta: por onde o cliente entra, o que a equipe faz e o que dá mais resultado resolver primeiro.",
+      },
+      {
+        title: "Escopo por etapas",
+        description:
+          "A primeira versão resolve o que mais pesa hoje. O resto entra em etapas, com a lista escrita e combinada antes de começar.",
+      },
+      {
+        title: "Construção com você acompanhando",
+        description:
+          "Você vê o sistema tomar forma e testa com a equipe de verdade, no celular de quem vai usar, antes de virar rotina.",
+      },
+      {
+        title: "Em uso, e ajustado com o uso",
+        description:
+          "A base que você já tem entra no sistema, a equipe é treinada, e eu ajusto o que o uso real mostrar.",
+      },
+    ],
+    includedTitle: "O que costuma entrar no sistema",
+    included: [
+      {
+        title: "Clientes com histórico",
+        description:
+          "Cadastro, contatos e tudo o que já foi feito pra cada cliente, num lugar só.",
+      },
+      {
+        title: "Agenda e ordem de serviço",
+        description:
+          "Os serviços do dia com a equipe escalada, e cada visita registrada do começo ao fim.",
+      },
+      {
+        title: "Financeiro",
+        description:
+          "O que entra, o que sai e o que vence, com a cobrança ligada ao serviço que foi feito.",
+      },
+      {
+        title: "Estoque",
+        description:
+          "Os produtos com a quantidade de cada um, baixa conforme o uso e aviso antes de acabar.",
+      },
+      {
+        title: "Lembretes automáticos",
+        description:
+          "Retorno, vencimento e cobrança avisados no WhatsApp, sem ninguém precisar lembrar.",
+      },
+      {
+        title: "Cada um vê o que pode",
+        description:
+          "Cada pessoa entra com o próprio acesso, e o financeiro pode ficar só com você.",
+      },
+    ],
+    extras: {
+      title: "E pode ter também, conforme a sua operação",
+      items: [
+        "Atendente de IA no WhatsApp ligado ao sistema",
+        "Assinatura do cliente no celular",
+        "Certificado, contrato e ordem de serviço gerados pelo sistema",
+        "Contratos com visitas que se repetem",
+        "Painel com os números do mês",
+      ],
+    },
+    differential: {
+      eyebrow: "Sob medida",
+      title: "O sistema se adapta à empresa, e não o contrário",
+      icon: "wrench",
+      paragraphs: [
+        "Sistema pronto é feito pra média de muitas empresas. Quando o seu processo foge da média, a equipe volta pra planilha e o sistema vira só mais uma mensalidade.",
+        "Aqui ele nasce do jeito que a sua empresa já trabalha, com as regras que são suas: preço, comissão, prazo, garantia. E quando a regra muda, você fala direto com quem construiu o sistema.",
+      ],
+    },
+    case: {
+      client: "Blitz Saúde Ambiental",
+      segment: "Dedetização e limpeza de reservatórios",
+      logo: {
+        src: "/img/clientes/blitz-saude-ambiental.jpg",
+        width: 1280,
+        height: 415,
+      },
+      title: "Da ordem de serviço ao certificado, num lugar só",
+      before:
+        "A Blitz faz dedetização, desratização e limpeza de caixa d'água em São José de Ribamar e na grande São Luís. Com clientes de várias unidades e serviço que volta a cada três ou seis meses, a operação pedia mais do que conversa e planilha.",
+      after: [
+        "Cada visita vira uma ordem de serviço numerada, com a equipe escalada na agenda e a assinatura do cliente colhida no celular, na hora.",
+        "Ao concluir, o sistema emite o certificado do serviço com os produtos usados, e o estoque baixa sozinho.",
+        "Quando a garantia está perto de vencer, o sistema avisa a equipe e manda o lembrete pro cliente no WhatsApp.",
+        "Um contrato com visitas que se repetem já coloca as datas na agenda, e cada cobrança fica ligada ao serviço que foi feito.",
+      ],
+      takeaway:
+        "O serviço que volta a cada três ou seis meses deixou de depender de alguém lembrar.",
+    },
+    price: {
+      from: 3000,
+      summary:
+        "O valor depende de quantas partes o sistema tem e de quanto da operação ele cobre. A primeira versão resolve o que mais pesa, e o resto entra em etapas.",
+      notes: [
+        "Entrada de 30% e o restante parcelado",
+        "Valor fechado na proposta, com a lista do que entra escrita antes de começar",
+        "Sem licença por usuário: a hospedagem é paga direto ao fornecedor, na conta da sua empresa",
+      ],
+    },
+    faqs: [
+      {
+        question: "Por que não usar um sistema pronto?",
+        answer:
+          "Sistema pronto vale quando o seu processo é igual ao da maioria. Quando não é, você paga por usuário, usa uma parte e o resto continua na planilha. Sob medida faz sentido quando a operação tem regras próprias, como comissão, garantia, contrato com várias unidades ou serviço que se repete. O diagnóstico gratuito serve pra dizer qual dos dois é o seu caso.",
+      },
+      {
+        question: "Em quanto tempo fica pronto?",
+        answer:
+          "A primeira versão costuma ficar pronta entre 30 e 45 dias, contados da entrada e do envio das informações. O que não cabe nela entra em etapas, na ordem combinada por escrito antes de começar.",
+      },
+      {
+        question: "Tem mensalidade?",
+        answer:
+          "Não há licença por usuário. Existe o custo de hospedagem do sistema e, quando ele manda mensagem no WhatsApp ou usa IA, o custo desses serviços. Tudo é pago direto aos fornecedores, na conta da sua empresa, e eu passo a estimativa antes de começar.",
+      },
+      {
+        question: "Funciona no celular?",
+        answer:
+          "Sim. O sistema abre no navegador, no computador e no celular, sem instalar nada. É assim que a equipe em campo registra o serviço e colhe a assinatura do cliente.",
+      },
+      {
+        question: "Dá pra trazer o que eu já tenho em planilha?",
+        answer:
+          "Sim. A base que você tem hoje em planilha entra no sistema na implantação, e ninguém começa do zero. Se estiver em caderno, a gente combina a melhor forma de passar.",
+      },
+      {
+        question: "Posso mudar o sistema depois?",
+        answer:
+          "Pode. Regra de negócio muda, e o sistema precisa acompanhar. Ajuste e parte nova entram como uma etapa, com escopo e valor próprios, e você fala direto com quem construiu.",
+      },
+      {
+        question: "Vocês atendem fora de São Luís?",
+        answer:
+          "Sim. A Trinc Tecnologies fica em São Luís e a maior parte dos clientes é daqui, mas o trabalho é feito a distância e atende empresas de qualquer cidade.",
       },
     ],
   },

@@ -2,8 +2,9 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { Check, ChevronDown, ChevronRight, MessageCircle, ShieldCheck } from "lucide-react"
+import { Check, ChevronDown, ChevronRight, MessageCircle, ShieldCheck, Wrench } from "lucide-react"
 import { ChatDemo } from "@/components/ui/chat-demo"
+import { CrmDemo } from "@/components/ui/service-demos"
 import { ContactCta } from "@/components/sections/contact-cta"
 import { JsonLd } from "@/components/json-ld"
 import { site } from "@/lib/site"
@@ -48,6 +49,9 @@ export async function generateMetadata({
   }
 }
 
+const visuals = { chat: ChatDemo, crm: CrmDemo }
+const icons = { shield: ShieldCheck, wrench: Wrench }
+
 // Link de WhatsApp com a mensagem já dizendo de qual página a pessoa veio, pra
 // saber no atendimento qual serviço trouxe o contato.
 function whatsappFor(serviceName: string) {
@@ -84,6 +88,8 @@ export default async function ServicePage({
   if (!page) notFound()
 
   const waUrl = whatsappFor(page.name)
+  const Visual = page.visual ? visuals[page.visual] : null
+  const DifferentialIcon = page.differential ? icons[page.differential.icon] : null
   const path = `/servicos/${page.slug}`
 
   return (
@@ -153,9 +159,9 @@ export default async function ServicePage({
                 )}
               </div>
             </div>
-            {page.visual === "chat" && (
+            {Visual && (
               <div className="w-full max-w-md mx-auto lg:mx-0 lg:justify-self-end">
-                <ChatDemo />
+                <Visual />
               </div>
             )}
           </div>
@@ -230,12 +236,12 @@ export default async function ServicePage({
       </section>
 
       {/* Diferencial */}
-      {page.differential && (
+      {page.differential && DifferentialIcon && (
         <section className="max-w-7xl mx-auto px-4 md:px-8 pb-20">
           <div className="relative overflow-hidden rounded-3xl border border-brand/20 bg-brand/[0.06] px-6 py-12 md:px-14">
             <div className="grid gap-8 lg:grid-cols-[auto_minmax(0,1fr)] lg:gap-12">
               <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand/15 text-brand">
-                <ShieldCheck className="w-7 h-7" />
+                <DifferentialIcon className="w-7 h-7" />
               </span>
               <div className="space-y-5">
                 <SectionHeading eyebrow={page.differential.eyebrow} title={page.differential.title} />
@@ -259,11 +265,11 @@ export default async function ServicePage({
               <div className="flex items-center gap-4">
                 {page.case.logo && (
                   <Image
-                    src={page.case.logo}
+                    src={page.case.logo.src}
                     alt={`Logo ${page.case.client}`}
-                    width={64}
-                    height={64}
-                    className="h-16 w-16 rounded-xl object-cover border border-black/5 dark:border-white/10"
+                    width={page.case.logo.width}
+                    height={page.case.logo.height}
+                    className="h-16 w-auto max-w-[200px] rounded-xl object-contain border border-black/5 dark:border-white/10"
                   />
                 )}
                 <div>

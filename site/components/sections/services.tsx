@@ -86,6 +86,7 @@ const services: Service[] = [
       "O sistema é seu, sem mensalidade de ferramenta que não usa",
     ],
     visual: <CrmDemo />,
+    href: "/servicos/sistema-de-gestao-sob-medida",
   },
   {
     number: "05",
