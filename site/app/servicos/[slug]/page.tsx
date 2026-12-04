@@ -2,7 +2,17 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { Check, ChevronDown, ChevronRight, MessageCircle, ShieldCheck, Target, Wrench } from "lucide-react"
+import {
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  ChevronRight,
+  MessageCircle,
+  Search,
+  ShieldCheck,
+  Target,
+  Wrench,
+} from "lucide-react"
 import { ChatDemo } from "@/components/ui/chat-demo"
 import { CrmDemo, ProcessDemo } from "@/components/ui/service-demos"
 import { ContactCta } from "@/components/sections/contact-cta"
@@ -50,7 +60,7 @@ export async function generateMetadata({
 }
 
 const visuals = { chat: ChatDemo, crm: CrmDemo, process: ProcessDemo }
-const icons = { shield: ShieldCheck, wrench: Wrench, target: Target }
+const icons = { shield: ShieldCheck, wrench: Wrench, target: Target, search: Search }
 
 // Link de WhatsApp com a mensagem já dizendo de qual página a pessoa veio, pra
 // saber no atendimento qual serviço trouxe o contato.
@@ -133,7 +143,13 @@ export default async function ServicePage({
             </ol>
           </nav>
 
-          <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+          <div
+            className={
+              Visual
+                ? "grid items-center gap-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]"
+                : "max-w-3xl"
+            }
+          >
             <div className="space-y-6">
               <h1 className="text-4xl md:text-5xl font-semibold tracking-tight leading-[1.1]">
                 {page.title}
@@ -278,6 +294,17 @@ export default async function ServicePage({
                 </div>
               </div>
               <p className="text-gray-600 dark:text-gray-300">{page.case.before}</p>
+              {page.case.url && (
+                <a
+                  href={page.case.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex items-center gap-1 text-sm font-medium text-brand hover:underline"
+                >
+                  Ver o site no ar
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              )}
             </div>
             <div className="space-y-6">
               <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">Como ficou</p>

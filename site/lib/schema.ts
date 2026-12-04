@@ -70,7 +70,7 @@ export function businessSchema() {
       name: "Serviços",
       itemListElement: [
         "Atendimento com IA no WhatsApp",
-        "Desenvolvimento de sites",
+        "Criação de sites",
         "Sistema de gestão sob medida",
         "CRM",
         "Automação de processos",

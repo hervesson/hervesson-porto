@@ -38,13 +38,15 @@ export interface ServicePage {
     eyebrow: string
     title: string
     paragraphs: string[]
-    icon: "shield" | "wrench" | "target"
+    icon: "shield" | "wrench" | "target" | "search"
   }
   case?: {
     client: string
     segment: string
     // Tamanho real do arquivo, pra a logo aparecer sem corte, seja quadrada ou larga.
     logo?: { src: string; width: number; height: number }
+    // Endereço do trabalho no ar, quando dá pra mostrar (um site, por exemplo).
+    url?: string
     title: string
     before: string
     after: string[]
@@ -561,6 +563,164 @@ export const servicePages: ServicePage[] = [
         question: "Vocês atendem fora de São Luís?",
         answer:
           "Sim. A Trinc Tecnologies fica em São Luís e a maior parte dos clientes é daqui, mas o trabalho é feito a distância e atende empresas de qualquer cidade.",
+      },
+    ],
+  },
+  {
+    slug: "criacao-de-sites",
+    name: "Criação de sites",
+    title: "Criação de sites para empresas de São Luís",
+    metaTitle: "Criação de sites em São Luís",
+    metaDescription:
+      "Site profissional que explica o que a sua empresa faz, é feito pra aparecer no Google e leva o visitante direto pro WhatsApp. Rápido no celular.",
+    updatedAt: "2026-12-03",
+    intro:
+      "Antes de chamar, o cliente pesquisa. Um site feito pra sua empresa responde o que ela faz, onde fica e por que confiar, aparece pra quem procura no Google e leva direto pro WhatsApp.",
+    problem: {
+      title: "O cliente pesquisa antes de chamar",
+      items: [
+        {
+          title: "Quem não acha, chama outro",
+          description:
+            "Quem procura um serviço na cidade abre o Google. Se a sua empresa não aparece, a escolha acontece entre os concorrentes que aparecem.",
+        },
+        {
+          title: "Só o Instagram não responde tudo",
+          description:
+            "O perfil mostra o dia a dia, mas quem chega de fora quer saber em segundos o que você faz, onde fica e como chamar.",
+        },
+        {
+          title: "Site antigo afasta",
+          description:
+            "Site lento, que quebra no celular ou não diz o que a empresa faz, passa a impressão de empresa parada.",
+        },
+      ],
+    },
+    stepsTitle: "Da conversa ao site no ar",
+    steps: [
+      {
+        title: "Diagnóstico gratuito",
+        description:
+          "Eu entendo o que a sua empresa vende, pra quem, e o que o cliente precisa ver antes de chamar.",
+      },
+      {
+        title: "Texto e estrutura",
+        description:
+          "Escrevo o texto com você, usando as palavras que o seu cliente digita pra procurar, e defino as seções.",
+      },
+      {
+        title: "Design e construção",
+        description:
+          "O site ganha a identidade da sua marca e é construído pra abrir rápido no celular.",
+      },
+      {
+        title: "No ar e no Google",
+        description:
+          "Publico no domínio da sua empresa, cadastro no Google Search Console e envio o mapa do site pra o Google começar a ler.",
+      },
+    ],
+    includedTitle: "O que vem no site",
+    included: [
+      {
+        title: "Feito pro celular",
+        description:
+          "A maior parte das visitas chega pelo celular, e o site é pensado primeiro pra ele.",
+      },
+      {
+        title: "Botão de WhatsApp",
+        description: "Em cada seção, levando o visitante direto pra conversa.",
+      },
+      {
+        title: "Preparado pro Google",
+        description:
+          "Título, descrição e dados estruturados que dizem ao Google o que a empresa faz e onde fica.",
+      },
+      {
+        title: "Mapa e avaliações",
+        description:
+          "Onde a empresa fica e o que os clientes dizem no Google, na mesma página.",
+      },
+      {
+        title: "Leve e rápido",
+        description: "Página que demora pra abrir perde a visita antes de carregar.",
+      },
+      {
+        title: "Texto que explica",
+        description:
+          "Escrito pra dizer o que você faz em poucos segundos, sem enrolação.",
+      },
+    ],
+    extras: {
+      title: "E pode ter também",
+      items: [
+        "Blog pra aparecer em mais buscas",
+        "Uma página pra cada serviço",
+        "Formulário que cai direto no CRM",
+        "Agendamento ou pedido online",
+        "Imagem própria quando o link é compartilhado no WhatsApp",
+      ],
+    },
+    differential: {
+      eyebrow: "Feito pra ser achado",
+      title: "Site bonito que ninguém acha não traz cliente",
+      icon: "search",
+      paragraphs: [
+        "Muito site é feito só pra ficar bonito. Sem as palavras que o cliente usa pra procurar, sem dados estruturados e sem ninguém avisar o Google, ele fica no ar e ninguém chega.",
+        "Aqui o site já nasce com a estrutura que o Google e as IAs leem, e eu uso no seu o mesmo que uso no meu: título com o serviço e a cidade, uma página pra cada serviço e o mapa do site enviado ao Google.",
+      ],
+    },
+    case: {
+      client: "Zig Zag Help",
+      segment: "Costuraria e moda praia no Recreio, Rio de Janeiro",
+      logo: { src: "/img/clientes/zig-zag-help.png", width: 365, height: 400 },
+      url: "https://zig-zag-help.vercel.app",
+      title: "Do Instagram pra um endereço próprio",
+      before:
+        "A Zig Zag Help faz ajustes, reformas e moda praia autoral no Recreio dos Bandeirantes, no Rio, desde 2020. O Instagram era o canal principal, e faltava um endereço próprio pra quem procura costureira no Google.",
+      after: [
+        "Logo no topo, uma frase diz o que a loja faz e onde fica: consertos e ajustes sob medida no Recreio dos Bandeirantes.",
+        "Cada seção tem o botão de WhatsApp, pra quem chega pedir orçamento sem procurar o número.",
+        "Mapa, avaliações do Google e o convite pra avaliar ficam no mesmo lugar.",
+        "Dados estruturados de comércio local, mapa do site e imagem de compartilhamento ajudam o Google e o WhatsApp a entender a página.",
+      ],
+      takeaway:
+        "O Instagram continua mostrando as peças. O site passou a responder, num lugar só, o que a loja faz, onde fica e como chamar.",
+    },
+    faqs: [
+      {
+        question: "Já tenho Instagram, preciso de site?",
+        answer:
+          "O Instagram mostra o dia a dia, e o site responde quem chega de fora: o que você faz, onde fica e como chamar. Ele também é o que aparece quando alguém procura o seu serviço no Google, coisa que o perfil não resolve sozinho.",
+      },
+      {
+        question: "O site vai aparecer no Google?",
+        answer:
+          "Ele é entregue com tudo o que o Google precisa pra ler e entender a página, e já enviado pra ele. A posição em cada busca depende também da concorrência e do tempo, e ninguém sério garante primeiro lugar.",
+      },
+      {
+        question: "Quanto custa um site?",
+        answer:
+          "Depende de quantas páginas e do que o site precisa fazer, como blog, formulário ou agendamento. O valor sai fechado na proposta, depois do diagnóstico gratuito.",
+      },
+      {
+        question: "Quanto tempo leva?",
+        answer:
+          "Depende do tamanho do site e de quando o texto e as fotos ficam prontos. O prazo vai escrito na proposta, contado a partir da entrada e do envio do material.",
+      },
+      {
+        question: "Preciso ter domínio?",
+        answer:
+          "Se ainda não tiver, eu te ajudo a registrar o endereço .com.br no nome da sua empresa. O domínio fica sempre no seu nome.",
+      },
+      {
+        question: "Tem custo mensal?",
+        answer:
+          "Existe o custo do domínio, pago uma vez por ano no Registro.br, e o da hospedagem quando o site precisa de uma paga. Os dois ficam na conta da sua empresa, e eu passo os valores antes de começar.",
+      },
+      {
+        question: "Vocês atendem fora de São Luís?",
+        answer:
+          "Sim. O site da Zig Zag Help, por exemplo, é de uma loja no Rio de Janeiro. O trabalho é feito a distância e atende empresas de qualquer cidade.",
       },
     ],
   },
