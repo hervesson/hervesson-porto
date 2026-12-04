@@ -65,7 +65,7 @@ function BrowserFrame({ url, children }: { url: string; children: ReactNode }) {
   )
 }
 
-/* 02 — Tráfego pago: busca no Google com o anúncio em primeiro lugar */
+/* 02. Tráfego pago: busca no Google com o anúncio em primeiro lugar */
 const QUERY = "loja de móveis planejados"
 
 export function AdsDemo() {
@@ -137,7 +137,7 @@ export function AdsDemo() {
   )
 }
 
-/* 03 — Conteúdo: post de Instagram com carrossel passando sozinho */
+/* 03. Conteúdo: post de Instagram com carrossel passando sozinho */
 const SLIDES = [
   "Decidir no feeling tá custando caro",
   "Antes: planilha solta. Depois: sistema em tempo real",
@@ -214,7 +214,7 @@ export function InstaDemo() {
   )
 }
 
-/* 04 — Sistemas & CRM: cadastro salvo e card andando no funil */
+/* 04. Sistemas & CRM: cadastro salvo e card andando no funil */
 const NAME = "Mariana Silva"
 const COLUMNS = ["Novo", "Contato", "Proposta"]
 
@@ -305,7 +305,7 @@ export function CrmDemo() {
   )
 }
 
-/* 05 — Processo & operação: esteira do lead à entrega acendendo */
+/* 05. Processo & operação: esteira do lead à entrega acendendo */
 const STEPS = [
   { icon: UserPlus, label: "Lead" },
   { icon: MessageCircle, label: "Atendimento" },

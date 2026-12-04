@@ -5,7 +5,7 @@ import { formatBRL, servicePages } from "@/lib/servicos"
 import { sectorPages } from "@/lib/setores"
 import { getClientCases, otherClients, servedCompanies } from "@/lib/clientes"
 
-// llms.txt (llmstxt.org) — resumo do site em markdown pra LLMs entenderem o
+// llms.txt (llmstxt.org): resumo do site em markdown pra LLMs entenderem o
 // negócio sem precisar rastrear/interpretar o HTML inteiro. Gerado a partir do
 // conteúdo real, então não desatualiza quando um post novo entra.
 export const dynamic = "force-static"

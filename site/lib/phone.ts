@@ -1,4 +1,4 @@
-// Máscara em tempo real pro campo de WhatsApp do form — BR, sem DDI:
+// Máscara em tempo real pro campo de WhatsApp do form (BR, sem DDI):
 // (98) 98895-8835. Trava em 11 dígitos (DDD + 9 dígitos), então não dá pra
 // digitar mais do que precisa.
 export function maskPhoneBR(raw: string): string {

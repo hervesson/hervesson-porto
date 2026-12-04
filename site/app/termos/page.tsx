@@ -40,11 +40,11 @@ export default function TermosPage() {
         <List
           items={[
             <>
-              <strong>O site</strong> — conteúdo informativo, blog e formulário de
+              <strong>O site</strong>: conteúdo informativo, blog e formulário de
               contato.
             </>,
             <>
-              <strong>A plataforma</strong> — os sistemas de atendimento e
+              <strong>A plataforma</strong>: os sistemas de atendimento e
               pedidos por WhatsApp que desenvolvemos e operamos para empresas
               contratantes.
             </>,
@@ -73,7 +73,7 @@ export default function TermosPage() {
         <p>A empresa contratante é responsável por:</p>
         <List
           items={[
-            "Manter corretos os dados que alimentam o sistema — cardápio, preços, taxas, horários e áreas de entrega. Nós fornecemos as ferramentas de edição; o conteúdo é dela.",
+            "Manter corretos os dados que alimentam o sistema: cardápio, preços, taxas, horários e áreas de entrega. Nós fornecemos as ferramentas de edição; o conteúdo é dela.",
             "Cumprir as obrigações fiscais, sanitárias, consumeristas e trabalhistas da própria atividade.",
             "Entregar os produtos e serviços vendidos pelo canal e responder por eles perante o consumidor.",
             "Cumprir as políticas do WhatsApp e da Meta, em especial a Política de Mensagens Comerciais, e não usar o canal para mensagem não solicitada.",
@@ -135,7 +135,7 @@ export default function TermosPage() {
         </p>
         <p>
           Marca, logotipo, textos, imagens e dados da contratante permanecem
-          dela. O conteúdo do nosso site e do blog é nosso — a reprodução exige
+          dela. O conteúdo do nosso site e do blog é nosso, e a reprodução exige
           citação da fonte e link para a página original.
         </p>
       </Section>
@@ -166,7 +166,7 @@ export default function TermosPage() {
         </p>
         <p>
           Podemos suspender o serviço em caso de inadimplência, uso que viole
-          estes termos ou as políticas da Meta, ou determinação legal — sempre
+          estes termos ou as políticas da Meta, ou determinação legal, sempre
           com aviso prévio, exceto quando a suspensão imediata for necessária
           para conter dano ou cumprir ordem de autoridade.
         </p>

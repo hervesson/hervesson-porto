@@ -4,7 +4,7 @@ import { site } from "@/lib/site"
 import { servicePages } from "@/lib/servicos"
 import { sectorPages } from "@/lib/setores"
 
-// Sitemap gerado a partir do conteúdo real — posts em draft ficam de fora
+// Sitemap gerado a partir do conteúdo real: posts em draft ficam de fora
 // automaticamente (getPublishedPosts já filtra), então nunca vaza rascunho
 // pro Google.
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -63,7 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),
-    // Páginas jurídicas — precisam ser públicas e indexáveis: a análise de
+    // Páginas jurídicas: precisam ser públicas e indexáveis: a análise de
     // integridade da Meta acessa a política de privacidade pela URL.
     // lastModified fixo na data da revisão do texto (ver lib/legal.ts), não
     // new Date(), pra não sinalizar mudança a cada build.

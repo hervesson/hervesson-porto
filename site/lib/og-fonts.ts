@@ -2,7 +2,7 @@ import fs from "fs"
 import path from "path"
 
 // Fontes da marca pras imagens de OG. O ImageResponse (satori) não enxerga o
-// next/font — precisa do arquivo bruto, e só aceita ttf/otf/woff (woff2 não).
+// next/font: precisa do arquivo bruto, e só aceita ttf/otf/woff (woff2 não).
 // Ficam vendorizadas no repo (licença OFL) em vez de buscadas na rede, pra o
 // build não depender de CDN externo.
 const dir = path.join(process.cwd(), "lib/fonts")

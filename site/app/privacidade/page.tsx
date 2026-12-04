@@ -32,7 +32,7 @@ export default function PrivacidadePage() {
         </p>
         <p>
           Encarregado pelo tratamento de dados pessoais (DPO), nos termos do
-          art. 41 da LGPD: {legal.encarregado} —{" "}
+          art. 41 da LGPD: {legal.encarregado},{" "}
           <a
             href={`mailto:${legal.emailPrivacidade}`}
             className="underline underline-offset-4 hover:text-foreground transition-colors"
@@ -48,11 +48,11 @@ export default function PrivacidadePage() {
         <List
           items={[
             <>
-              <strong>Nosso site</strong> — navegação, formulário de contato e
+              <strong>Nosso site</strong>: navegação, formulário de contato e
               blog.
             </>,
             <>
-              <strong>Nossa plataforma de atendimento</strong> — os sistemas de
+              <strong>Nossa plataforma de atendimento</strong>: os sistemas de
               atendimento e pedidos por WhatsApp que desenvolvemos e operamos
               para empresas clientes.
             </>,
@@ -67,7 +67,7 @@ export default function PrivacidadePage() {
         </p>
         <p>
           Somos <strong>controladora</strong> quando decidimos sobre o
-          tratamento — é o caso dos dados de quem preenche o formulário do nosso
+          tratamento. É o caso dos dados de quem preenche o formulário do nosso
           site, de quem nos procura como potencial cliente e de quem já é nosso
           cliente contratante.
         </p>
@@ -75,7 +75,7 @@ export default function PrivacidadePage() {
           Somos <strong>operadora</strong> quando tratamos dados em nome de uma
           empresa cliente. Se você é consumidor e conversou pelo WhatsApp com um
           estabelecimento que usa nossa plataforma, quem decide sobre aqueles
-          dados é o próprio estabelecimento — nós apenas processamos conforme as
+          dados é o próprio estabelecimento. Nós apenas processamos conforme as
           instruções dele. Nesse caso, dirija seu pedido ao estabelecimento. Se
           preferir nos procurar, encaminhamos a ele.
         </p>
@@ -119,20 +119,20 @@ export default function PrivacidadePage() {
           items={[
             <>
               <strong>Execução de contrato e procedimentos preliminares</strong>{" "}
-              (inciso V) — para responder a quem nos procura, elaborar propostas,
+              (inciso V): para responder a quem nos procura, elaborar propostas,
               prestar os serviços contratados, processar pedidos e pagamentos.
             </>,
             <>
-              <strong>Cumprimento de obrigação legal</strong> (inciso II) — para
+              <strong>Cumprimento de obrigação legal</strong> (inciso II): para
               guardar registros fiscais e contábeis pelos prazos exigidos por lei.
             </>,
             <>
-              <strong>Legítimo interesse</strong> (inciso IX) — para manter a
+              <strong>Legítimo interesse</strong> (inciso IX): para manter a
               segurança dos sistemas, prevenir fraude e abuso, e entender de forma
               agregada como o site é usado.
             </>,
             <>
-              <strong>Consentimento</strong> (inciso I) — quando pedimos
+              <strong>Consentimento</strong> (inciso I): quando pedimos
               autorização específica para algo, como sincronizar o histórico de
               conversas anteriores de um estabelecimento no momento em que ele
               adere à plataforma.
@@ -166,23 +166,23 @@ export default function PrivacidadePage() {
         <List
           items={[
             <>
-              <strong>Meta Platforms</strong> — operadora do WhatsApp, por onde a
+              <strong>Meta Platforms</strong>: operadora do WhatsApp, por onde a
               conversa acontece.
             </>,
             <>
-              <strong>Anthropic</strong> — provedora do modelo de linguagem que
+              <strong>Anthropic</strong>: provedora do modelo de linguagem que
               redige as respostas automáticas.
             </>,
             <>
-              <strong>Provedores de pagamento</strong> — para gerar a cobrança e
+              <strong>Provedores de pagamento</strong>: para gerar a cobrança e
               confirmar a transação.
             </>,
             <>
-              <strong>Provedores de infraestrutura e hospedagem</strong> — para
+              <strong>Provedores de infraestrutura e hospedagem</strong>: para
               manter os sistemas no ar.
             </>,
             <>
-              <strong>Autoridades públicas</strong> — quando houver obrigação
+              <strong>Autoridades públicas</strong>: quando houver obrigação
               legal ou ordem judicial.
             </>,
           ]}
@@ -252,7 +252,7 @@ export default function PrivacidadePage() {
             {legal.emailPrivacidade}
           </a>
           . Respondemos em até 15 dias. Podemos pedir informações que confirmem
-          sua identidade antes de atender — é uma proteção contra pedidos feitos
+          sua identidade antes de atender. É uma proteção contra pedidos feitos
           por terceiros em seu nome.
         </p>
       </Section>

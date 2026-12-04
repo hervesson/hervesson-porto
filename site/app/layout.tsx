@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      // Sem limite de tamanho de trecho/preview — deixa o Google montar o
+      // Sem limite de tamanho de trecho/preview: deixa o Google montar o
       // melhor resultado possível em vez de cortar por padrão conservador.
       "max-snippet": -1,
       "max-image-preview": "large",

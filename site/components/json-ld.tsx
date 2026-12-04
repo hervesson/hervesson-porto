@@ -1,4 +1,4 @@
-// Injeta dados estruturados. Server component — o JSON sai no HTML da resposta,
+// Injeta dados estruturados. Server component: o JSON sai no HTML da resposta,
 // que é o que os crawlers leem (script injetado via JS não é garantido).
 export function JsonLd({ data }: { data: object }) {
   return (
