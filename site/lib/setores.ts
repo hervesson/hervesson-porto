@@ -164,6 +164,157 @@ export const sectorPages: SectorPage[] = [
       },
     ],
   },
+  {
+    slug: "dedetizacao",
+    sector: "Dedetização",
+    audience: "Empresas de dedetização, controle de pragas e limpeza de caixa d'água",
+    name: "Sistema para dedetizadora",
+    title: "Sistema para dedetizadora: da ordem de serviço ao certificado e ao retorno",
+    metaTitle: "Sistema para dedetizadora em São Luís",
+    metaDescription:
+      "Ordem de serviço no celular com assinatura do cliente, certificado da RDC 622 da Anvisa, estoque que baixa sozinho, garantia e contratos na agenda.",
+    updatedAt: "2026-12-04",
+    intro:
+      "Ordem de serviço no celular, certificado da RDC 622 gerado na conclusão, estoque que baixa sozinho e a garantia de cada serviço à vista pra virar retorno. É o sistema que eu construí pra Blitz Saúde Ambiental, de São José de Ribamar.",
+    visual: "pest",
+    problem: {
+      title: "O serviço volta a cada três ou seis meses, e alguém precisa lembrar",
+      items: [
+        {
+          title: "Retorno que ninguém avisa",
+          description:
+            "A garantia vence, o cliente não lembra e a equipe não tem como saber de cabeça. É serviço já vendido uma vez que deixa de voltar.",
+        },
+        {
+          title: "Certificado montado na mão",
+          description:
+            "A norma da Anvisa pede pragas alvo, produtos com registro, prazo de garantia e responsável técnico. Montar isso a cada serviço toma tempo e abre espaço pra faltar um item.",
+        },
+        {
+          title: "Programação de cabeça",
+          description:
+            "A equipe do dia seguinte montada no telefone, o produto usado anotado no papel e o estoque conferido só quando acaba.",
+        },
+      ],
+    },
+    stepsTitle: "Da primeira visita ao retorno na agenda",
+    steps: [
+      {
+        title: "Diagnóstico gratuito",
+        description:
+          "Eu acompanho como a empresa recebe o pedido, monta a equipe, executa, emite o certificado e cobra, e onde a informação se perde.",
+      },
+      {
+        title: "Cadastros da operação",
+        description:
+          "Serviços, pragas, produtos com registro na Anvisa, responsável técnico e prazos de garantia, que é o que o certificado exige.",
+      },
+      {
+        title: "Equipe no celular",
+        description:
+          "O técnico abre a ordem de serviço no celular, marca o que aplicou, colhe a assinatura do cliente e conclui. Poucos toques, pra ele de fato usar.",
+      },
+      {
+        title: "No ar, com acompanhamento",
+        description:
+          "A agenda, o estoque e o financeiro passam a se alimentar do que a equipe registra. Eu acompanho as primeiras semanas e ajusto o que o uso mostrar.",
+      },
+    ],
+    includedTitle: "O que o sistema faz pela dedetizadora",
+    included: [
+      {
+        title: "Ordem de serviço numerada",
+        description:
+          "Cada visita confirmada vira uma OS com número, equipe escalada e turno, pronta pra imprimir.",
+      },
+      {
+        title: "Execução no celular",
+        description:
+          "O técnico registra pragas, produtos e quantidades, e colhe a assinatura de quem acompanhou o serviço.",
+      },
+      {
+        title: "Certificado da RDC 622",
+        description:
+          "Sai na conclusão, com pragas alvo, produtos e registro na Anvisa, prazo de garantia e responsável técnico.",
+      },
+      {
+        title: "Estoque que baixa sozinho",
+        description: "O produto usado em cada visita sai do estoque quando o serviço é fechado.",
+      },
+      {
+        title: "Garantia à vista",
+        description:
+          "As garantias perto de vencer aparecem numa lista, com cliente e serviço, pra equipe avisar e marcar o retorno.",
+      },
+      {
+        title: "Contratos com visitas",
+        description:
+          "O contrato com visitas que se repetem já gera as datas na agenda, e cada cobrança fica ligada ao serviço.",
+      },
+    ],
+    extras: {
+      title: "Também dá pra incluir",
+      items: [
+        "Orçamentos em quadro, do pedido à aprovação",
+        "Contas a receber e inadimplência",
+        "Ficha técnica e FISPQ de cada produto",
+        "Clientes com vários endereços",
+        "Painel com serviços por técnico e por bairro",
+      ],
+    },
+    differential: {
+      eyebrow: "Uma corrente só",
+      title: "Certificado, garantia e retorno são o mesmo dado",
+      icon: "target",
+      paragraphs: [
+        "O certificado que a Anvisa exige já traz o prazo de garantia. E o fim da garantia é justamente a hora de oferecer o próximo serviço.",
+        "Por isso o sistema trata os três como uma corrente: o serviço concluído gera o certificado, a garantia começa a contar e, quando ela está perto de vencer, o cliente aparece na lista de retornos. O documento que a lei manda entregar vira o lembrete da próxima venda.",
+      ],
+    },
+    case: getServicePage("sistema-de-gestao-sob-medida")?.case,
+    faqs: [
+      {
+        question: "O certificado segue a RDC 622 da Anvisa?",
+        answer:
+          "Segue. Ele sai com pragas alvo, produtos e registro, prazo de garantia e responsável técnico com o registro no conselho. Os dados vêm dos cadastros, então ninguém digita tudo de novo a cada serviço.",
+      },
+      {
+        question: "O técnico precisa de computador?",
+        answer:
+          "Não. A execução é toda no celular: abrir a ordem de serviço, marcar o que foi aplicado, colher a assinatura e concluir.",
+      },
+      {
+        question: "E se o responsável técnico trocar ou um produto mudar de registro?",
+        answer:
+          "O certificado guarda uma cópia do que valia no dia do serviço. Trocar o cadastro depois não reescreve documento já entregue.",
+      },
+      {
+        question: "Funciona com contrato de condomínio e de empresa?",
+        answer:
+          "Funciona. O cliente pode ter vários endereços, e o contrato com visitas que se repetem já coloca as datas na agenda, cada uma com a sua ordem de serviço.",
+      },
+      {
+        question: "Serve pra limpeza de caixa d'água e sanitização?",
+        answer:
+          "Serve. Os serviços, as pragas e os prazos de garantia são cadastrados por você, então o sistema acompanha o que a empresa oferece.",
+      },
+      {
+        question: "Por que não usar um sistema pronto pra dedetizadora?",
+        answer:
+          "Às vezes resolve, e se for o seu caso eu digo no diagnóstico. Os prontos cobram mensalidade, muitas vezes por faixa de funcionário, e a empresa se adapta ao software. O sob medida segue a rotina que a sua equipe já tem.",
+      },
+      {
+        question: "Quanto custa?",
+        answer:
+          "Depende do que entra além da ordem de serviço e do certificado, como contratos, estoque e financeiro. O valor sai fechado na proposta, depois do diagnóstico gratuito. Hospedagem tem custo mensal, pago direto ao fornecedor, e eu passo a estimativa antes de começar.",
+      },
+      {
+        question: "Vocês atendem fora de São Luís?",
+        answer:
+          "Sim. A Blitz fica em São José de Ribamar e a Trinc em São Luís, mas o sistema roda na internet e o trabalho é feito a distância.",
+      },
+    ],
+  },
 ]
 
 export function getSectorPage(slug: string) {

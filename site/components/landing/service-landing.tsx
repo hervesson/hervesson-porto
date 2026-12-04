@@ -13,7 +13,7 @@ import {
   Wrench,
 } from "lucide-react"
 import { ChatDemo } from "@/components/ui/chat-demo"
-import { CrmDemo, LegalDemo, ProcessDemo } from "@/components/ui/service-demos"
+import { CrmDemo, LegalDemo, PestDemo, ProcessDemo } from "@/components/ui/service-demos"
 import { ContactCta } from "@/components/sections/contact-cta"
 import { site } from "@/lib/site"
 import { formatBRL, type ServicePage } from "@/lib/servicos"
@@ -21,7 +21,13 @@ import { formatBRL, type ServicePage } from "@/lib/servicos"
 // Layout único das páginas de venda: serviço (/servicos) e setor (/setores).
 // Cada página só escolhe os dados e o caminho de navegação; o desenho é este.
 
-const visuals = { chat: ChatDemo, crm: CrmDemo, process: ProcessDemo, legal: LegalDemo }
+const visuals = {
+  chat: ChatDemo,
+  crm: CrmDemo,
+  process: ProcessDemo,
+  legal: LegalDemo,
+  pest: PestDemo,
+}
 const icons = { shield: ShieldCheck, wrench: Wrench, target: Target, search: Search }
 
 // Link de WhatsApp com a mensagem já dizendo de qual página a pessoa veio, pra

@@ -19,6 +19,11 @@ import {
   FolderOpen,
   CalendarClock,
   BadgeCheck,
+  ClipboardList,
+  SprayCan,
+  FileCheck2,
+  ShieldCheck,
+  CalendarSync,
   type LucideIcon,
 } from "lucide-react"
 
@@ -320,6 +325,19 @@ const LEGAL_STEPS = [
 
 export function LegalDemo() {
   return <PipelineDemo steps={LEGAL_STEPS} url="sistema.seuescritorio.adv.br/prazos" />
+}
+
+/* Dedetização: do serviço feito à volta do cliente */
+const PEST_STEPS = [
+  { icon: ClipboardList, label: "Ordem de serviço" },
+  { icon: SprayCan, label: "Aplicação" },
+  { icon: FileCheck2, label: "Certificado" },
+  { icon: ShieldCheck, label: "Garantia" },
+  { icon: CalendarSync, label: "Retorno" },
+]
+
+export function PestDemo() {
+  return <PipelineDemo steps={PEST_STEPS} url="sistema.suadedetizadora.com.br/servicos" />
 }
 
 // Esteira genérica: as etapas acendem uma a uma, em loop.

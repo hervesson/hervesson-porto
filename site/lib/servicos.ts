@@ -27,8 +27,9 @@ export interface ServicePage {
   updatedAt: string
   intro: string
   // Animação ao lado do título: a conversa no WhatsApp, o cadastro no CRM, a
-  // esteira de processo ou o caminho da intimação (advocacia).
-  visual?: "chat" | "crm" | "process" | "legal"
+  // esteira de processo, o caminho da intimação (advocacia) ou o ciclo do
+  // serviço de dedetização.
+  visual?: "chat" | "crm" | "process" | "legal" | "pest"
   problem: { title: string; items: ServiceStep[] }
   stepsTitle: string
   steps: ServiceStep[]
@@ -351,11 +352,15 @@ export const servicePages: ServicePage[] = [
       after: [
         "Cada visita vira uma ordem de serviço numerada, com a equipe escalada na agenda e a assinatura do cliente colhida no celular, na hora.",
         "Ao concluir, o sistema emite o certificado do serviço com os produtos usados, e o estoque baixa sozinho.",
-        "Quando a garantia está perto de vencer, o sistema avisa a equipe e manda o lembrete pro cliente no WhatsApp.",
+        "Quando a garantia está perto de vencer, o serviço aparece na lista de retornos, com o cliente e o endereço, pra equipe avisar e marcar a volta.",
         "Um contrato com visitas que se repetem já coloca as datas na agenda, e cada cobrança fica ligada ao serviço que foi feito.",
       ],
       takeaway:
         "O serviço que volta a cada três ou seis meses deixou de depender de alguém lembrar.",
+      more: {
+        label: "Ver a solução completa pra dedetizadora",
+        href: "/setores/dedetizacao",
+      },
     },
     price: {
       from: 3000,
