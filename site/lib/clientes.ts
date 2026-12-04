@@ -29,17 +29,20 @@ export function getClientCases(): ClientCase[] {
 }
 
 // Todas as empresas atendidas, citadas pelo nome na página Sobre e no
-// llms.txt (autorizado pelo Hervesson). Dois logos da faixa da home ainda não
-// foram identificados (1647454630554.jpg e 1659364837745.jpg): entram aqui
-// quando tiverem nome.
+// llms.txt (autorizado pelo Hervesson). Logo novo na faixa da home
+// (public/img/clientes) pede o nome aqui também.
 export const servedCompanies = [
+  "A Lista Área 98",
   "Arena Power Mix",
   "Blitz Saúde Ambiental",
   "Dr. Porto Advogado",
   "i9 Store",
+  "Limax",
+  "MEAT",
   "Moura Gestão de Condomínios",
   "Netmotors",
   "Quallit",
+  "Specter Labs",
   "Studio Gleice Pacheco",
   "Zig Zag Help",
 ]
