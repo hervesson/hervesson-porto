@@ -1,14 +1,14 @@
 ---
 title: "8 sinais de que sua empresa ainda roda na mão"
 description: "Pedido no caderno, WhatsApp lotado e Pix conferido um por um: 8 cenas de dezembro que todo empresário de São Luís conhece, e como resolver cada uma delas."
-date: 2026-12-02
+date: 2026-12-04
 keywords:
   - organizar pequena empresa
   - organizar pedidos do WhatsApp
   - controle de pedidos
   - fechamento de caixa do mês
   - empresário em São Luís
-draft: true
+draft: false
 ---
 
 Dezembro é o mês em que o pequeno negócio mais vende e mais se enrola. O WhatsApp não para, a ceia tem encomenda, a cliente quer encaixe no sábado e o caixa fecha no olho.
@@ -23,7 +23,7 @@ Você avisou que fecha às 18h. Mesmo assim, a mensagem chega quase meia-noite. 
 
 Não é exagero. Segundo [levantamento da Opinion Box divulgado em 2026](https://www.abcdacomunicacao.com.br/seis-em-cada-dez-brasileiros-ja-desistiram-de-comprar-pelo-whatsapp-mas-o-canal-segue-sendo-o-de-maior-potencial-de-retorno-no-crm-do-varejo/), mais de 6 em cada 10 brasileiros já desistiram de uma compra pelo WhatsApp. E a demora pra responder aparece como a principal reclamação de quem é atendido pela internet, [segundo pesquisa da Locaweb](https://www.meioemensagem.com.br/marketing/atendimento-online-o-que-mais-incomoda-os-consumidores).
 
-**O que fazer:** no WhatsApp Business, ligue a mensagem de ausência com o seu horário e o link do catálogo. É gratuito e leva dez minutos. Quando o volume passa disso, um atendente com IA responde na hora, mostra o que tem e já anota o pedido.
+**O que fazer:** no WhatsApp Business, ligue a mensagem de ausência com o seu horário e o link do catálogo. É gratuito e leva dez minutos. Quando o volume passa disso, [um atendente com IA](/servicos/atendimento-ia-whatsapp) responde na hora, mostra o que tem e já anota o pedido.
 
 ## 2. As 47 conversas não lidas
 
@@ -37,13 +37,13 @@ Cada "já saiu?" é alguém da equipe parando o que está fazendo pra responder.
 
 **O que fazer:** avisar antes de o cliente perguntar. Uma mensagem quando o pedido entra em preparo e outra quando sai pra entrega. No começo dá pra fazer com mensagem pronta. Depois, o sistema manda sozinho.
 
-Foi assim no sistema que eu fiz pra Arena Power Mix, açaiteria aqui de São Luís: a cozinha clica em "começar preparo" e o cliente recebe o aviso no WhatsApp na mesma hora. Ninguém precisa parar pra responder.
+Foi assim no [sistema de pedidos que eu fiz pra Arena Power Mix](/setores/delivery), uma açaiteria: a cozinha clica em "começar preparo" e o cliente recebe o aviso no WhatsApp na mesma hora. Ninguém precisa parar pra responder.
 
 ## 4. O caderno de pedidos
 
 O caderno funciona até o dia em que alguém risca o pedido errado, a página molha ou a caneta falha. E ele não responde perguntas simples: quanto eu vendi essa semana? Quem é o cliente que mais compra? O Seu Zé pagou?
 
-**O que fazer:** o primeiro passo é uma planilha com data, cliente, pedido, valor e se pagou. Quando ficar pesado manter, é hora de um sistema em que o pedido já entra registrado, sem ninguém digitar a mesma coisa duas vezes.
+**O que fazer:** o primeiro passo é uma planilha com data, cliente, pedido, valor e se pagou. Quando ficar pesado manter, é hora de [um sistema](/servicos/sistema-de-gestao-sob-medida) em que o pedido já entra registrado, sem ninguém digitar a mesma coisa duas vezes.
 
 ## 5. Só a Cris sabe a senha
 
@@ -84,6 +84,6 @@ Se você se reconheceu em três ou mais cenas, essa é a ordem que eu recomendo,
 
 Eu trabalho exatamente nessa parte: pego o que a empresa faz na mão e transformo em sistema. Atendimento com IA no WhatsApp, pedido que cai direto na cozinha, Pix que confirma sozinho e fechamento que sai pronto. Atendo empresas de São Luís e região, de preferência dentro do próprio negócio.
 
-A primeira conversa é um diagnóstico gratuito: a gente mapeia onde a sua operação trava e quanto isso custa por mês.
+A primeira conversa é um diagnóstico gratuito: a gente mapeia onde a sua operação trava e quanto isso custa por mês. O que eu já entreguei pra outras empresas está em [clientes e projetos](/clientes).
 
-[Bora conversar](/#contato). E o carrossel com as 8 cenas está no [meu Instagram](https://instagram.com/hervessongporto), caso você queira mandar pra aquele amigo que é o 3 e o 6 ao mesmo tempo.
+[Bora conversar](/#contato). E manda esse texto pra aquele amigo que é o 3 e o 6 ao mesmo tempo. Tem mais conteúdo assim no [meu Instagram](https://instagram.com/hervessongporto).
