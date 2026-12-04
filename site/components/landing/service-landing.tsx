@@ -13,7 +13,13 @@ import {
   Wrench,
 } from "lucide-react"
 import { ChatDemo } from "@/components/ui/chat-demo"
-import { CrmDemo, LegalDemo, PestDemo, ProcessDemo } from "@/components/ui/service-demos"
+import {
+  CrmDemo,
+  DeliveryDemo,
+  LegalDemo,
+  PestDemo,
+  ProcessDemo,
+} from "@/components/ui/service-demos"
 import { ContactCta } from "@/components/sections/contact-cta"
 import { site } from "@/lib/site"
 import { formatBRL, type ServicePage } from "@/lib/servicos"
@@ -27,6 +33,7 @@ const visuals = {
   process: ProcessDemo,
   legal: LegalDemo,
   pest: PestDemo,
+  delivery: DeliveryDemo,
 }
 const icons = { shield: ShieldCheck, wrench: Wrench, target: Target, search: Search }
 

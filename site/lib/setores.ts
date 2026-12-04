@@ -315,6 +315,158 @@ export const sectorPages: SectorPage[] = [
       },
     ],
   },
+  {
+    slug: "delivery",
+    sector: "Açaiteria e delivery",
+    audience: "Açaiterias, lanchonetes e negócios de delivery que vendem pelo WhatsApp",
+    name: "Sistema de pedidos pelo WhatsApp",
+    title: "Sistema de pedidos pelo WhatsApp para açaiteria e delivery",
+    metaTitle: "Sistema de pedidos pelo WhatsApp para delivery",
+    metaDescription:
+      "O cliente monta o pedido clicando dentro do WhatsApp, paga por Pix, cartão ou dinheiro, e o pedido cai na cozinha. Cardápio, horário e números no painel.",
+    updatedAt: "2026-12-04",
+    intro:
+      "O cliente monta o pedido clicando nas opções dentro do próprio WhatsApp, escolhe entrega ou retirada e paga. O pedido cai na tela da cozinha, e cada etapa avisa o cliente sozinha. É o sistema que eu construí pra Arena Power Mix, uma açaiteria que vende pelo WhatsApp.",
+    visual: "delivery",
+    problem: {
+      title: "No horário de pico, quem anota o pedido não dá conta",
+      items: [
+        {
+          title: "Pedido digitado na conversa",
+          description:
+            "Cada pedido é uma troca de mensagens: tamanho, complemento, endereço, troco. No pico, a fila de conversas cresce mais rápido do que dá pra responder.",
+        },
+        {
+          title: "Anotação que muda no caminho",
+          description:
+            "O pedido passa da conversa pro papel e do papel pra cozinha. A cada passagem, um complemento pode ficar pra trás ou sair trocado.",
+        },
+        {
+          title: "Venda sem número",
+          description:
+            "Sem registro, não dá pra saber qual sabor vende mais, quanto entrou na semana nem quem são os clientes que voltam.",
+        },
+      ],
+    },
+    stepsTitle: "Do cardápio no papel ao pedido na cozinha",
+    steps: [
+      {
+        title: "Diagnóstico gratuito",
+        description:
+          "Eu entendo como os pedidos chegam hoje, o cardápio, as formas de pagamento, a entrega e o que trava no horário de pico.",
+      },
+      {
+        title: "Cardápio e regras",
+        description:
+          "Tamanhos, complementos, preços, bairros com taxa de entrega, horário de funcionamento e formas de pagamento cadastrados no painel.",
+      },
+      {
+        title: "WhatsApp conectado",
+        description:
+          "O número da loja é conectado pela API oficial da Meta, e o dono continua usando o WhatsApp Business no celular, no mesmo número.",
+      },
+      {
+        title: "Teste e abertura",
+        description:
+          "Tudo roda primeiro só com números de teste. Quando o fluxo está redondo, abre pros clientes, com acompanhamento nas primeiras semanas.",
+      },
+    ],
+    includedTitle: "O que o sistema faz pela loja",
+    included: [
+      {
+        title: "Pedido montado por clique",
+        description:
+          "O cliente escolhe produto, tamanho e complementos tocando nas opções, sem digitar, e confere o resumo antes de fechar.",
+      },
+      {
+        title: "Entrega ou retirada",
+        description:
+          "Na entrega, o cliente manda a localização e o bairro define a taxa. Na retirada, ele só confirma.",
+      },
+      {
+        title: "Pix, cartão ou dinheiro",
+        description:
+          "Pix pela chave da loja, cartão na maquininha na entrega ou dinheiro, com o troco informado no pedido.",
+      },
+      {
+        title: "Tela da cozinha",
+        description:
+          "O pedido chega com alerta sonoro, sem preço nem endereço, com os complementos agrupados e destaque quando passa do tempo.",
+      },
+      {
+        title: "Cliente avisado sozinho",
+        description:
+          "Quando o preparo começa, quando fica pronto e quando sai pra entrega, a mensagem vai pro cliente sem ninguém digitar.",
+      },
+      {
+        title: "Cardápio que obedece a cozinha",
+        description:
+          "Acabou um item, um clique tira ele do WhatsApp na hora. E a loja abre e fecha sozinha no horário configurado.",
+      },
+    ],
+    extras: {
+      title: "Também dá pra incluir",
+      items: [
+        "Atendente de IA pra dúvidas sobre cardápio e horário",
+        "Botão pra assumir a conversa e pausar a IA",
+        "Painel com faturamento, ticket médio e recompra",
+        "Movimento por hora e ranking de complementos",
+        "Acesso por pessoa: balcão, cozinha e dono",
+      ],
+    },
+    differential: {
+      eyebrow: "Clique, não texto",
+      title: "O pedido é montado por botão, e a IA fica na borda",
+      icon: "target",
+      paragraphs: [
+        "Pedido de comida tem detalhe demais pra depender de interpretação: tamanho, complemento, troco, endereço. Por isso o pedido é montado por clique, com opções fechadas, e o valor é calculado pelo sistema, não pela conversa.",
+        "A IA entra onde ajuda: responder dúvida sobre cardápio e horário, reconhecer quem quer pedir e abrir o cardápio, e chamar uma pessoa quando o cliente pede. O que vai pra cozinha nunca depende de a IA ter entendido certo.",
+      ],
+    },
+    case: getServicePage("atendimento-ia-whatsapp")?.case,
+    faqs: [
+      {
+        question: "Preciso trocar o número da loja?",
+        answer:
+          "Não. O número que os clientes já conhecem é conectado à API oficial, e o WhatsApp Business continua funcionando no seu celular, no mesmo número. Pra conexão não cair, o aplicativo precisa ser aberto pelo menos uma vez a cada 14 dias.",
+      },
+      {
+        question: "O cliente precisa baixar algum aplicativo?",
+        answer:
+          "Não. Tudo acontece dentro do WhatsApp que ele já usa: escolher, conferir, pagar e acompanhar o pedido.",
+      },
+      {
+        question: "É a API oficial do WhatsApp?",
+        answer:
+          "É. A Trinc Tecnologies é empresa verificada e aprovada pela Meta como provedora de tecnologia, e a conexão usa a API oficial, e não ferramenta que imita o aplicativo.",
+      },
+      {
+        question: "E se o cliente quiser falar com uma pessoa?",
+        answer:
+          "A IA reconhece o pedido e chama alguém da loja. No painel, o botão Assumir pausa a IA naquela conversa, e quando o dono responde pelo celular ela também se cala sozinha.",
+      },
+      {
+        question: "Serve pra pizzaria, lanchonete ou restaurante?",
+        answer:
+          "Serve. O cardápio, os tamanhos e os complementos são cadastrados por você. A açaiteria é o caso que já existe, e o mesmo fluxo vale pra qualquer pedido montado por opções.",
+      },
+      {
+        question: "Como funciona o pagamento?",
+        answer:
+          "Pix pela chave da loja, cartão na maquininha na entrega ou dinheiro, com o troco informado no pedido. Pedido em dinheiro chega pra loja aceitar ou recusar antes de ir pra cozinha.",
+      },
+      {
+        question: "Quanto custa?",
+        answer:
+          "Depende do cardápio, da entrega e do que entra além do pedido, como IA e painel de números. O valor sai fechado na proposta, depois do diagnóstico gratuito. Hospedagem, IA e as mensagens que a Meta cobra são pagas direto aos fornecedores, e eu passo a estimativa antes de começar.",
+      },
+      {
+        question: "Vocês atendem fora de São Luís?",
+        answer:
+          "Sim. O sistema roda na internet, e a conexão com o WhatsApp é feita a distância, com o dono da loja acompanhando.",
+      },
+    ],
+  },
 ]
 
 export function getSectorPage(slug: string) {

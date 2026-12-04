@@ -24,6 +24,10 @@ import {
   FileCheck2,
   ShieldCheck,
   CalendarSync,
+  Wallet,
+  ChefHat,
+  BellRing,
+  Bike,
   type LucideIcon,
 } from "lucide-react"
 
@@ -338,6 +342,19 @@ const PEST_STEPS = [
 
 export function PestDemo() {
   return <PipelineDemo steps={PEST_STEPS} url="sistema.suadedetizadora.com.br/servicos" />
+}
+
+/* Delivery: do pedido no WhatsApp à entrega */
+const DELIVERY_STEPS = [
+  { icon: MessageCircle, label: "Pedido no WhatsApp" },
+  { icon: Wallet, label: "Pagamento" },
+  { icon: ChefHat, label: "Cozinha" },
+  { icon: BellRing, label: "Pronto" },
+  { icon: Bike, label: "Entrega" },
+]
+
+export function DeliveryDemo() {
+  return <PipelineDemo steps={DELIVERY_STEPS} url="sistema.sualoja.com.br/pedidos" />
 }
 
 // Esteira genérica: as etapas acendem uma a uma, em loop.

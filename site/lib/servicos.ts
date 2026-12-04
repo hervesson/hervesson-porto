@@ -27,9 +27,9 @@ export interface ServicePage {
   updatedAt: string
   intro: string
   // Animação ao lado do título: a conversa no WhatsApp, o cadastro no CRM, a
-  // esteira de processo, o caminho da intimação (advocacia) ou o ciclo do
-  // serviço de dedetização.
-  visual?: "chat" | "crm" | "process" | "legal" | "pest"
+  // esteira de processo, o caminho da intimação (advocacia), o ciclo do
+  // serviço de dedetização ou o caminho do pedido (delivery).
+  visual?: "chat" | "crm" | "process" | "legal" | "pest" | "delivery"
   problem: { title: string; items: ServiceStep[] }
   stepsTitle: string
   steps: ServiceStep[]
@@ -183,6 +183,10 @@ export const servicePages: ServicePage[] = [
       ],
       takeaway:
         "O trabalho manual saiu do meio do caminho, e a informação que antes se perdia passou a ficar registrada sozinha.",
+      more: {
+        label: "Ver a solução completa pra açaiteria e delivery",
+        href: "/setores/delivery",
+      },
     },
     price: {
       from: 1775,
