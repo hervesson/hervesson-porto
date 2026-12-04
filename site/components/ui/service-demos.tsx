@@ -14,6 +14,12 @@ import {
   FileText,
   Handshake,
   Package,
+  Newspaper,
+  Bell,
+  FolderOpen,
+  CalendarClock,
+  BadgeCheck,
+  type LucideIcon,
 } from "lucide-react"
 
 function useLoop(run: (schedule: (fn: () => void, ms: number) => void) => number) {
@@ -300,6 +306,30 @@ const STEPS = [
 ]
 
 export function ProcessDemo() {
+  return <PipelineDemo steps={STEPS} url="sistema.suaempresa.com.br/operacao" />
+}
+
+/* Advocacia: o caminho da intimação, do Diário ao prazo confirmado */
+const LEGAL_STEPS = [
+  { icon: Newspaper, label: "Diário" },
+  { icon: Bell, label: "Intimação" },
+  { icon: FolderOpen, label: "Processo" },
+  { icon: CalendarClock, label: "Prazo sugerido" },
+  { icon: BadgeCheck, label: "Advogado confirma" },
+]
+
+export function LegalDemo() {
+  return <PipelineDemo steps={LEGAL_STEPS} url="sistema.seuescritorio.adv.br/prazos" />
+}
+
+// Esteira genérica: as etapas acendem uma a uma, em loop.
+function PipelineDemo({
+  steps: STEPS,
+  url,
+}: {
+  steps: { icon: LucideIcon; label: string }[]
+  url: string
+}) {
   const [active, setActive] = useState(-1)
 
   useLoop((schedule) => {
@@ -314,7 +344,7 @@ export function ProcessDemo() {
   })
 
   return (
-    <BrowserFrame url="sistema.suaempresa.com.br/operacao">
+    <BrowserFrame url={url}>
       <div className="flex h-[180px] items-center">
         <div className="relative w-full">
           <div className="absolute left-[10%] right-[10%] top-[22px] h-px bg-white/10" />
@@ -337,7 +367,7 @@ export function ProcessDemo() {
                   <step.icon className="h-4 w-4" />
                 </div>
                 <span
-                  className={`mt-2 text-[10px] transition-colors duration-500 ${
+                  className={`mt-2 text-center text-[10px] leading-tight transition-colors duration-500 ${
                     i <= active ? "text-gray-200" : "text-gray-500"
                   }`}
                 >

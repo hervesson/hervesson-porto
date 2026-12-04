@@ -138,17 +138,26 @@ export function serviceSchemaId(slug: string) {
 // Página de serviço: o Service aponta pra empresa (provider) pelo @id, então o
 // Google lê "a Trinc Tecnologies oferece isso em São Luís". O preço vai como
 // mínimo, porque o valor final depende do escopo.
-export function serviceSchema(page: ServicePage) {
-  const url = `${site.url}/servicos/${page.slug}`
+// Página de setor usa o mesmo formato, no próprio endereço, com o público
+// (audience) dizendo pra quem é.
+export function serviceSchema(
+  page: ServicePage,
+  options: { path?: string; audience?: string } = {},
+) {
+  const path = options.path ?? `/servicos/${page.slug}`
+  const url = `${site.url}${path}`
   return {
     "@type": "Service",
-    "@id": serviceSchemaId(page.slug),
+    "@id": options.path ? `${url}#service` : serviceSchemaId(page.slug),
     name: page.name,
     serviceType: page.name,
     description: page.metaDescription,
     url,
     provider: { "@id": SCHEMA_IDS.business },
     areaServed: site.areaServed.map((name) => ({ "@type": "Place", name })),
+    ...(options.audience && {
+      audience: { "@type": "BusinessAudience", audienceType: options.audience },
+    }),
     ...(page.price && {
       offers: {
         "@type": "Offer",

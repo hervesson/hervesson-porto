@@ -4,6 +4,7 @@ import { AtSign, Briefcase, Mail } from "lucide-react"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
 import { servicePages } from "@/lib/servicos"
+import { sectorPages } from "@/lib/setores"
 
 export function Footer() {
   return (
@@ -60,6 +61,15 @@ export function Footer() {
             <Link
               key={page.slug}
               href={`/servicos/${page.slug}`}
+              className="hover:text-foreground transition-colors"
+            >
+              {page.name}
+            </Link>
+          ))}
+          {sectorPages.map((page) => (
+            <Link
+              key={page.slug}
+              href={`/setores/${page.slug}`}
               className="hover:text-foreground transition-colors"
             >
               {page.name}

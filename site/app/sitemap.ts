@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next"
 import { getPublishedPosts } from "@/lib/posts"
 import { site } from "@/lib/site"
 import { servicePages } from "@/lib/servicos"
+import { sectorPages } from "@/lib/setores"
 
 // Sitemap gerado a partir do conteúdo real — posts em draft ficam de fora
 // automaticamente (getPublishedPosts já filtra), então nunca vaza rascunho
@@ -25,6 +26,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // por "serviço + São Luís". lastModified é a data da revisão do texto.
     ...servicePages.map((page) => ({
       url: `${site.url}/servicos/${page.slug}`,
+      lastModified: new Date(page.updatedAt),
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
+    ...sectorPages.map((page) => ({
+      url: `${site.url}/setores/${page.slug}`,
       lastModified: new Date(page.updatedAt),
       changeFrequency: "monthly" as const,
       priority: 0.9,

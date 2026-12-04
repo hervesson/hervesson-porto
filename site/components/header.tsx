@@ -3,6 +3,7 @@ import Link from "next/link"
 import { ChevronDown } from "lucide-react"
 import { site } from "@/lib/site"
 import { servicePages } from "@/lib/servicos"
+import { sectorPages } from "@/lib/setores"
 
 const nav = [
   { label: "Clientes", href: "/clientes" },
@@ -53,6 +54,21 @@ export function Header() {
                       className="block rounded-xl px-4 py-3 text-foreground hover:bg-white/5 transition-colors"
                     >
                       {page.name}
+                    </Link>
+                  </li>
+                ))}
+                <li className="mt-1 border-t border-black/5 dark:border-white/10 pt-1">
+                  <p className="px-4 pt-2 pb-1 text-xs font-medium uppercase tracking-wide text-gray-500">
+                    Por setor
+                  </p>
+                </li>
+                {sectorPages.map((page) => (
+                  <li key={page.slug}>
+                    <Link
+                      href={`/setores/${page.slug}`}
+                      className="block rounded-xl px-4 py-3 text-foreground hover:bg-white/5 transition-colors"
+                    >
+                      {page.sector}
                     </Link>
                   </li>
                 ))}

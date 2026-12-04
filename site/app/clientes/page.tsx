@@ -134,6 +134,15 @@ export default function ClientesPage() {
                   Como funciona e quanto custa
                   <ChevronRight className="w-4 h-4" />
                 </Link>
+                {c.more && (
+                  <Link
+                    href={c.more.href}
+                    className="inline-flex items-center gap-1 text-brand hover:underline"
+                  >
+                    {c.more.label}
+                    <ChevronRight className="w-4 h-4" />
+                  </Link>
+                )}
                 {c.url && (
                   <a
                     href={c.url}

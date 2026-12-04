@@ -2,6 +2,7 @@ import { getPublishedPosts } from "@/lib/posts"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
 import { formatBRL, servicePages } from "@/lib/servicos"
+import { sectorPages } from "@/lib/setores"
 import { getClientCases, otherClients, servedCompanies } from "@/lib/clientes"
 
 // llms.txt (llmstxt.org) — resumo do site em markdown pra LLMs entenderem o
@@ -54,6 +55,12 @@ ${servicePages
         p.price ? ` Implantação a partir de ${formatBRL(p.price.from)}.` : ""
       }`,
   )
+  .join("\n")}
+
+## Páginas por setor
+
+${sectorPages
+  .map((p) => `- [${p.name}](${site.url}/setores/${p.slug}): ${p.metaDescription}`)
   .join("\n")}
 
 ## Clientes e projetos

@@ -26,8 +26,9 @@ export interface ServicePage {
   // Quando o texto foi revisado pela última vez (sitemap).
   updatedAt: string
   intro: string
-  // Animação ao lado do título: a conversa no WhatsApp ou o cadastro no CRM.
-  visual?: "chat" | "crm" | "process"
+  // Animação ao lado do título: a conversa no WhatsApp, o cadastro no CRM, a
+  // esteira de processo ou o caminho da intimação (advocacia).
+  visual?: "chat" | "crm" | "process" | "legal"
   problem: { title: string; items: ServiceStep[] }
   stepsTitle: string
   steps: ServiceStep[]
@@ -51,6 +52,9 @@ export interface ServicePage {
     before: string
     after: string[]
     takeaway: string
+    // Outra página ligada ao caso, como a do setor do cliente. Aparece no fim do
+    // caso, nas páginas de serviço e de setor e na página de clientes.
+    more?: { label: string; href: string }
   }
   // Preço de referência. Pra tirar o preço da página, é só apagar este bloco.
   price?: { from: number; summary: string; notes: string[] }
@@ -527,6 +531,10 @@ export const servicePages: ServicePage[] = [
       ],
       takeaway:
         "O prazo deixou de depender de alguém abrir o Diário página por página, e a decisão continua com o advogado.",
+      more: {
+        label: "Ver a solução completa pra escritório de advocacia",
+        href: "/setores/advocacia",
+      },
     },
     faqs: [
       {
