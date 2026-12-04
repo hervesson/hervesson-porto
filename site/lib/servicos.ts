@@ -161,7 +161,7 @@ export const servicePages: ServicePage[] = [
     },
     differential: {
       eyebrow: "Conexão oficial",
-      title: "Sem risco de ter o número bloqueado",
+      title: "Sem o risco da conexão não oficial",
       icon: "shield",
       paragraphs: [
         "Muita ferramenta barata liga o WhatsApp por um caminho não oficial, que imita o WhatsApp Web. Funciona até o dia em que o número é bloqueado, e junto com ele vai o principal canal de venda da empresa.",
@@ -217,7 +217,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Quanto custa por mês pra manter?",
         answer:
-          "Além da implantação, existem os custos de uso: a IA cobra pelo volume de conversa, e a Meta cobra pelas mensagens que a empresa inicia, como lembrete e campanha. Responder quem chamou primeiro não tem custo de mensagem. Esses valores são pagos direto aos fornecedores, e eu te passo a estimativa pro seu volume antes de começar.",
+          "Além da implantação, existem os custos de uso: a IA cobra pelo volume de conversa, e a Meta cobra pelas mensagens que a empresa inicia, como lembrete e campanha. Responder quem chamou primeiro tem 1.000 mensagens por mês sem custo em cada número, e acima disso a Meta cobra por mensagem. Esses valores são pagos direto aos fornecedores, e eu te passo a estimativa pro seu volume antes de começar.",
       },
       {
         question: "Em quanto tempo fica pronto?",
