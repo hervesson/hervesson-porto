@@ -26,6 +26,9 @@ export const site = {
   email: "hervessonporto@trinctecnologies.com.br",
   instagram: "https://instagram.com/hervessongporto",
   instagramHandle: "@hervessongporto",
+  // Endereço completo do perfil do LinkedIn. Vazio = não aparece no site nem
+  // nos dados estruturados. Preencher só com o endereço confirmado.
+  linkedin: "https://www.linkedin.com/in/hervesson-porto-42023979",
   // Telefone em formato E.164, usado no JSON-LD (schema.org espera assim).
   phone: "+5598988958835",
   // Área de atuação declarada nos dados estruturados.

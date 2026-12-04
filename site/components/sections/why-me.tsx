@@ -1,5 +1,6 @@
 import Image from "next/image"
-import { UserCheck, Wrench, Sparkles, Handshake } from "lucide-react"
+import Link from "next/link"
+import { UserCheck, Wrench, Sparkles, Handshake, ChevronRight } from "lucide-react"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
 
@@ -75,6 +76,13 @@ export function WhyMe() {
               de alguém pensando em TI do jeito que pensa em estratégia: antes
               do problema aparecer, não depois.&rdquo;
             </blockquote>
+            <Link
+              href="/sobre"
+              className="inline-flex items-center gap-1 text-sm font-medium text-brand hover:underline"
+            >
+              Conhecer a minha trajetória
+              <ChevronRight className="w-4 h-4" />
+            </Link>
           </div>
           <div className="grid gap-5 sm:grid-cols-2">
             {reasons.map((reason) => (

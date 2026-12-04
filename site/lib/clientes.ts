@@ -28,6 +28,22 @@ export function getClientCases(): ClientCase[] {
     .map((p) => ({ ...p.case!, service: { name: p.name, slug: p.slug } }))
 }
 
+// Todas as empresas atendidas, citadas pelo nome na página Sobre e no
+// llms.txt (autorizado pelo Hervesson). Dois logos da faixa da home ainda não
+// foram identificados (1647454630554.jpg e 1659364837745.jpg): entram aqui
+// quando tiverem nome.
+export const servedCompanies = [
+  "Arena Power Mix",
+  "Blitz Saúde Ambiental",
+  "Dr. Porto Advogado",
+  "i9 Store",
+  "Moura Gestão de Condomínios",
+  "Netmotors",
+  "Quallit",
+  "Studio Gleice Pacheco",
+  "Zig Zag Help",
+]
+
 // Clientes que ainda não têm caso escrito numa página de serviço.
 export const otherClients: {
   name: string

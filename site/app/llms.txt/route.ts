@@ -2,7 +2,7 @@ import { getPublishedPosts } from "@/lib/posts"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
 import { formatBRL, servicePages } from "@/lib/servicos"
-import { getClientCases, otherClients } from "@/lib/clientes"
+import { getClientCases, otherClients, servedCompanies } from "@/lib/clientes"
 
 // llms.txt (llmstxt.org) — resumo do site em markdown pra LLMs entenderem o
 // negócio sem precisar rastrear/interpretar o HTML inteiro. Gerado a partir do
@@ -34,6 +34,7 @@ fundada por ele em dezembro de 2021, com sede em ${site.company.city}, ${site.co
 - Fundador: ${site.name}
 - Sede: ${site.company.city}, ${site.company.region}, Brasil
 - Site oficial: ${site.url}
+- Página sobre ele e a empresa: ${site.url}/sobre
 
 ## Serviços
 
@@ -64,6 +65,8 @@ ${getClientCases()
   .join("\n")}
 ${otherClients.map((c) => `- ${c.name}: ${c.description}`).join("\n")}
 
+Empresas atendidas: ${servedCompanies.join(", ")}.
+
 ## Blog
 
 ${posts
@@ -76,6 +79,7 @@ ${posts
 - WhatsApp: ${site.phone}
 - E-mail: ${site.email}
 - Instagram: ${site.instagram}
+- LinkedIn: ${site.linkedin}
 `
 
   return new Response(body, {

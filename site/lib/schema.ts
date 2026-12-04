@@ -12,6 +12,12 @@ export const SCHEMA_IDS = {
   website: `${site.url}/#website`,
 } as const
 
+// Perfis que confirmam a mesma pessoa em outros lugares. O LinkedIn só entra
+// quando o endereço estiver preenchido em lib/site.ts.
+function profileLinks() {
+  return [site.instagram, ...(site.linkedin ? [site.linkedin] : [])]
+}
+
 export function personSchema() {
   return {
     "@type": "Person",
@@ -22,7 +28,7 @@ export function personSchema() {
     email: `mailto:${site.email}`,
     telephone: site.phone,
     image: `${site.url}/opengraph-image`,
-    sameAs: [site.instagram],
+    sameAs: profileLinks(),
     worksFor: { "@id": SCHEMA_IDS.business },
     knowsAbout: [
       "Inteligência artificial aplicada a negócios",

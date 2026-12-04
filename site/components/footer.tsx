@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-import { AtSign, Mail } from "lucide-react"
+import { AtSign, Briefcase, Mail } from "lucide-react"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
 import { servicePages } from "@/lib/servicos"
@@ -40,6 +40,16 @@ export function Footer() {
           >
             <AtSign className="w-4 h-4" /> {site.instagramHandle}
           </a>
+          {site.linkedin && (
+            <a
+              href={site.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 hover:text-foreground transition-colors"
+            >
+              <Briefcase className="w-4 h-4" /> LinkedIn
+            </a>
+          )}
           <a
             href={`mailto:${site.email}`}
             className="inline-flex items-center gap-2 hover:text-foreground transition-colors"
@@ -55,6 +65,12 @@ export function Footer() {
               {page.name}
             </Link>
           ))}
+          <Link
+            href="/sobre"
+            className="hover:text-foreground transition-colors"
+          >
+            Sobre
+          </Link>
           <Link
             href="/clientes"
             className="hover:text-foreground transition-colors"

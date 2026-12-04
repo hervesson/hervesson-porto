@@ -29,6 +29,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
+    // Página Sobre: responde "quem é Hervesson Porto" e "o que é a Trinc".
+    {
+      url: `${site.url}/sobre`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "yearly" as const,
+      priority: 0.7,
+    },
     // Página de clientes: a prova que liga as páginas de serviço. Data fixa
     // da última revisão dos casos.
     {
