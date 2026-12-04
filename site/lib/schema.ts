@@ -70,7 +70,8 @@ export function businessSchema() {
     },
     founder: { "@id": SCHEMA_IDS.person },
     areaServed: site.areaServed.map((name) => ({ "@type": "Place", name })),
-    sameAs: [site.instagram],
+    sameAs: [site.instagram, site.googleBusinessProfile],
+    hasMap: site.googleBusinessProfile,
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Serviços",
@@ -198,7 +199,7 @@ export function breadcrumbSchema(trail: { name: string; path: string }[]) {
   }
 }
 
-// Empacota tudo num único bloco @graph — um <script> só por página, que é o
+// Empacota tudo num único bloco @graph: um <script> só por página, que é o
 // formato que o Google prefere quando as entidades se referenciam.
 export function graph(...nodes: object[]) {
   return { "@context": "https://schema.org", "@graph": nodes }

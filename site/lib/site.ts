@@ -31,6 +31,19 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/hervesson-porto-42023979",
   // Telefone em formato E.164, usado no JSON-LD (schema.org espera assim).
   phone: "+5598988958835",
-  // Área de atuação declarada nos dados estruturados.
-  areaServed: ["São Luís", "São José de Ribamar", "Maranhão", "Brasil"],
+  // Perfil da Trinc no Google (Maps e Busca). Entra no sameAs da empresa pra o
+  // Google ligar o site ao perfil: sem isso, a busca por "Trinc Tecnologies"
+  // era corrigida pra "Trinca Technologies", outra empresa.
+  googleBusinessProfile: "https://www.google.com/maps?cid=13750123712786503118",
+  // Área de atuação declarada nos dados estruturados. As quatro cidades da Ilha
+  // batem com a área do perfil no Google. Maranhão e Brasil ficam porque há
+  // cliente atendido à distância (a Zig Zag, no Rio).
+  areaServed: [
+    "São Luís",
+    "São José de Ribamar",
+    "Paço do Lumiar",
+    "Raposa",
+    "Maranhão",
+    "Brasil",
+  ],
 }
