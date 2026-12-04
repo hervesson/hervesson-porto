@@ -29,6 +29,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
+    // Página de clientes: a prova que liga as páginas de serviço. Data fixa
+    // da última revisão dos casos.
+    {
+      url: `${site.url}/clientes`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
     {
       url: `${site.url}/blog`,
       lastModified: latestPostDate,

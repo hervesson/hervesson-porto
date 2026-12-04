@@ -1,4 +1,6 @@
 import fs from "fs"
+import Link from "next/link"
+import { ChevronRight } from "lucide-react"
 import path from "path"
 
 const logosDir = path.join(process.cwd(), "public/img/clientes")
@@ -45,6 +47,15 @@ export function Clients() {
           ))}
         </div>
       </div>
+      <p className="mt-8 text-center">
+        <Link
+          href="/clientes"
+          className="inline-flex items-center gap-1 text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-foreground transition-colors"
+        >
+          Ver o que foi feito pra cada um
+          <ChevronRight className="w-4 h-4" />
+        </Link>
+      </p>
     </section>
   )
 }

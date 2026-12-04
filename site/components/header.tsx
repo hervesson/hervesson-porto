@@ -5,6 +5,7 @@ import { site } from "@/lib/site"
 import { servicePages } from "@/lib/servicos"
 
 const nav = [
+  { label: "Clientes", href: "/clientes" },
   { label: "Como funciona", href: "/#como-funciona" },
   { label: "Sobre", href: "/#sobre" },
   { label: "Blog", href: "/blog" },

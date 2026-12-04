@@ -319,6 +319,13 @@ export default async function ServicePage({
               <blockquote className="border-l-2 border-brand pl-4 italic text-gray-700 dark:text-gray-200">
                 {page.case.takeaway}
               </blockquote>
+              <Link
+                href="/clientes"
+                className="inline-flex items-center gap-1 text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-foreground transition-colors"
+              >
+                Ver todos os clientes e projetos
+                <ChevronRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
         </section>

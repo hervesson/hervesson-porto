@@ -56,6 +56,12 @@ export function Footer() {
             </Link>
           ))}
           <Link
+            href="/clientes"
+            className="hover:text-foreground transition-colors"
+          >
+            Clientes e projetos
+          </Link>
+          <Link
             href="/blog"
             className="hover:text-foreground transition-colors"
           >

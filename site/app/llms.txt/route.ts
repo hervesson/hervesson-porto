@@ -2,6 +2,7 @@ import { getPublishedPosts } from "@/lib/posts"
 import { site } from "@/lib/site"
 import { legal } from "@/lib/legal"
 import { formatBRL, servicePages } from "@/lib/servicos"
+import { getClientCases, otherClients } from "@/lib/clientes"
 
 // llms.txt (llmstxt.org) — resumo do site em markdown pra LLMs entenderem o
 // negócio sem precisar rastrear/interpretar o HTML inteiro. Gerado a partir do
@@ -53,6 +54,15 @@ ${servicePages
       }`,
   )
   .join("\n")}
+
+## Clientes e projetos
+
+Página completa: ${site.url}/clientes
+
+${getClientCases()
+  .map((c) => `- ${c.client} (${c.segment}): ${c.title}. ${c.takeaway} Serviço: ${c.service.name}.`)
+  .join("\n")}
+${otherClients.map((c) => `- ${c.name}: ${c.description}`).join("\n")}
 
 ## Blog
 
