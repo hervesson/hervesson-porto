@@ -69,7 +69,7 @@ export const servicePages: ServicePage[] = [
     title: "Atendimento com IA no WhatsApp para empresas de São Luís",
     metaTitle: "Atendimento com IA no WhatsApp em São Luís",
     metaDescription:
-      "Atendente de IA que responde seus clientes no WhatsApp na hora, a qualquer hora, agenda e passa pra você quando precisa. Conexão oficial da Meta, no seu número atual.",
+      "Atendente de IA que responde no WhatsApp na hora, a qualquer hora, agenda e passa pra você quando precisa. Conexão oficial da Meta, no seu número atual.",
     updatedAt: "2026-12-03",
     intro:
       "Um atendente de IA que responde no WhatsApp da sua empresa na hora, inclusive à noite e no fim de semana. Ele tira as dúvidas que se repetem, qualifica quem chegou e agenda ou fecha o pedido. Quando a conversa pede uma pessoa, passa pra você.",

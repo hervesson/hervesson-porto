@@ -1,6 +1,6 @@
 ---
 title: "Sem TI forte, sua empresa trava sozinha"
-description: "Decisão no feeling, processo que depende de uma pessoa e ferramenta que não conversa com ferramenta: os quatro sinais de que falta estrutura de TI no seu negócio."
+description: "Decisão no feeling, processo que depende de uma pessoa e ferramenta que não conversa com outra: os quatro sinais de que falta estrutura de TI na empresa."
 date: 2026-07-04
 draft: false
 ---

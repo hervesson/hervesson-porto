@@ -8,7 +8,7 @@ export const site = {
   jobTitle: "Especialista em TI e IA aplicada a negócios",
   tagline: "Tecnologia · Estratégia · Resultados",
   description:
-    "Trinc Tecnologies, de Hervesson Porto: sistemas sob medida, CRM, atendimento com IA no WhatsApp, sites e tráfego pago pra empresas de São Luís que querem sair da planilha.",
+    "Trinc Tecnologies, de Hervesson Porto: sistemas sob medida, CRM, atendimento com IA no WhatsApp, sites e tráfego pago pra empresas de São Luís.",
   // A empresa por trás da marca pessoal. Precisa estar declarada no título, nos
   // dados estruturados e no llms.txt: sem isso, a busca por "Trinc Tecnologies"
   // caía na página de Termos e a IA do Google citava o Serasa como fonte.
